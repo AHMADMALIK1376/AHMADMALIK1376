@@ -1,575 +1,579 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 486" width="1240" height="486" role="img" aria-label="Every day of work as a printed star chart: 1159 contributions across 141 active days out of 523, each star a day placed by its week and weekday, brightness by commit count, brightest 117">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 486" width="1240" height="486" role="img" aria-label="Every day of work as a printed star chart: 1166 contributions across 142 active days out of 524, each star a day placed by its week and weekday, brightness by commit count, brightest 117">
 <title>Commit Activity</title>
 <defs><pattern id="cg" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#E6DBCA"/></pattern><style>
 @keyframes blip{0%,100%{opacity:1}50%{opacity:.25}}
 .blip{animation:blip 1.6s steps(1,end) infinite}
 .st{transform-box:fill-box;transform-origin:center}
-@keyframes ml3{0%,6.54%{opacity:0}10.54%,100%{opacity:1}}
+@keyframes ml3{0%,6.52%{opacity:0}10.52%,100%{opacity:1}}
 .ml3{animation:ml3 30.0s linear infinite}
-@keyframes ml5{0%,12.74%{opacity:0}16.74%,100%{opacity:1}}
+@keyframes ml5{0%,12.66%{opacity:0}16.66%,100%{opacity:1}}
 .ml5{animation:ml5 30.0s linear infinite}
-@keyframes cl7{0%,14.73%{stroke-dashoffset:1}18.73%,100%{stroke-dashoffset:0}}
+@keyframes cl7{0%,14.53%{stroke-dashoffset:1}18.53%,100%{stroke-dashoffset:0}}
 .cl7{stroke-dasharray:1;stroke-dashoffset:1;animation:cl7 30.0s linear infinite}
-@keyframes cl9{0%,14.73%{stroke-dashoffset:1}18.73%,100%{stroke-dashoffset:0}}
+@keyframes cl9{0%,14.53%{stroke-dashoffset:1}18.53%,100%{stroke-dashoffset:0}}
 .cl9{stroke-dasharray:1;stroke-dashoffset:1;animation:cl9 30.0s linear infinite}
-@keyframes cl11{0%,14.73%{stroke-dashoffset:1}18.73%,100%{stroke-dashoffset:0}}
+@keyframes cl11{0%,14.53%{stroke-dashoffset:1}18.53%,100%{stroke-dashoffset:0}}
 .cl11{stroke-dasharray:1;stroke-dashoffset:1;animation:cl11 30.0s linear infinite}
-@keyframes cl13{0%,14.73%{stroke-dashoffset:1}18.73%,100%{stroke-dashoffset:0}}
+@keyframes cl13{0%,14.53%{stroke-dashoffset:1}18.53%,100%{stroke-dashoffset:0}}
 .cl13{stroke-dasharray:1;stroke-dashoffset:1;animation:cl13 30.0s linear infinite}
-@keyframes cl15{0%,14.73%{stroke-dashoffset:1}18.73%,100%{stroke-dashoffset:0}}
+@keyframes cl15{0%,14.53%{stroke-dashoffset:1}18.53%,100%{stroke-dashoffset:0}}
 .cl15{stroke-dasharray:1;stroke-dashoffset:1;animation:cl15 30.0s linear infinite}
-@keyframes cl17{0%,14.73%{stroke-dashoffset:1}18.73%,100%{stroke-dashoffset:0}}
+@keyframes cl17{0%,14.53%{stroke-dashoffset:1}18.53%,100%{stroke-dashoffset:0}}
 .cl17{stroke-dasharray:1;stroke-dashoffset:1;animation:cl17 30.0s linear infinite}
-@keyframes ml19{0%,16.73%{opacity:0}20.73%,100%{opacity:1}}
+@keyframes ml19{0%,16.53%{opacity:0}20.53%,100%{opacity:1}}
 .ml19{animation:ml19 30.0s linear infinite}
-@keyframes cl21{0%,26.08%{stroke-dashoffset:1}30.08%,100%{stroke-dashoffset:0}}
+@keyframes cl21{0%,25.67%{stroke-dashoffset:1}29.67%,100%{stroke-dashoffset:0}}
 .cl21{stroke-dasharray:1;stroke-dashoffset:1;animation:cl21 30.0s linear infinite}
-@keyframes cl23{0%,26.08%{stroke-dashoffset:1}30.08%,100%{stroke-dashoffset:0}}
+@keyframes cl23{0%,25.67%{stroke-dashoffset:1}29.67%,100%{stroke-dashoffset:0}}
 .cl23{stroke-dasharray:1;stroke-dashoffset:1;animation:cl23 30.0s linear infinite}
-@keyframes cl25{0%,26.08%{stroke-dashoffset:1}30.08%,100%{stroke-dashoffset:0}}
+@keyframes cl25{0%,25.67%{stroke-dashoffset:1}29.67%,100%{stroke-dashoffset:0}}
 .cl25{stroke-dasharray:1;stroke-dashoffset:1;animation:cl25 30.0s linear infinite}
-@keyframes cl27{0%,26.08%{stroke-dashoffset:1}30.08%,100%{stroke-dashoffset:0}}
+@keyframes cl27{0%,25.67%{stroke-dashoffset:1}29.67%,100%{stroke-dashoffset:0}}
 .cl27{stroke-dasharray:1;stroke-dashoffset:1;animation:cl27 30.0s linear infinite}
-@keyframes cl29{0%,26.08%{stroke-dashoffset:1}30.08%,100%{stroke-dashoffset:0}}
+@keyframes cl29{0%,25.67%{stroke-dashoffset:1}29.67%,100%{stroke-dashoffset:0}}
 .cl29{stroke-dasharray:1;stroke-dashoffset:1;animation:cl29 30.0s linear infinite}
-@keyframes cl31{0%,26.08%{stroke-dashoffset:1}30.08%,100%{stroke-dashoffset:0}}
+@keyframes cl31{0%,25.67%{stroke-dashoffset:1}29.67%,100%{stroke-dashoffset:0}}
 .cl31{stroke-dasharray:1;stroke-dashoffset:1;animation:cl31 30.0s linear infinite}
-@keyframes cl33{0%,26.08%{stroke-dashoffset:1}30.08%,100%{stroke-dashoffset:0}}
+@keyframes cl33{0%,25.67%{stroke-dashoffset:1}29.67%,100%{stroke-dashoffset:0}}
 .cl33{stroke-dasharray:1;stroke-dashoffset:1;animation:cl33 30.0s linear infinite}
-@keyframes cl35{0%,26.08%{stroke-dashoffset:1}30.08%,100%{stroke-dashoffset:0}}
+@keyframes cl35{0%,25.67%{stroke-dashoffset:1}29.67%,100%{stroke-dashoffset:0}}
 .cl35{stroke-dasharray:1;stroke-dashoffset:1;animation:cl35 30.0s linear infinite}
-@keyframes cl37{0%,26.08%{stroke-dashoffset:1}30.08%,100%{stroke-dashoffset:0}}
+@keyframes cl37{0%,25.67%{stroke-dashoffset:1}29.67%,100%{stroke-dashoffset:0}}
 .cl37{stroke-dasharray:1;stroke-dashoffset:1;animation:cl37 30.0s linear infinite}
-@keyframes cl39{0%,26.08%{stroke-dashoffset:1}30.08%,100%{stroke-dashoffset:0}}
+@keyframes cl39{0%,25.67%{stroke-dashoffset:1}29.67%,100%{stroke-dashoffset:0}}
 .cl39{stroke-dasharray:1;stroke-dashoffset:1;animation:cl39 30.0s linear infinite}
-@keyframes cl41{0%,26.08%{stroke-dashoffset:1}30.08%,100%{stroke-dashoffset:0}}
+@keyframes cl41{0%,25.67%{stroke-dashoffset:1}29.67%,100%{stroke-dashoffset:0}}
 .cl41{stroke-dasharray:1;stroke-dashoffset:1;animation:cl41 30.0s linear infinite}
-@keyframes cl43{0%,26.08%{stroke-dashoffset:1}30.08%,100%{stroke-dashoffset:0}}
+@keyframes cl43{0%,25.67%{stroke-dashoffset:1}29.67%,100%{stroke-dashoffset:0}}
 .cl43{stroke-dasharray:1;stroke-dashoffset:1;animation:cl43 30.0s linear infinite}
-@keyframes cl45{0%,26.08%{stroke-dashoffset:1}30.08%,100%{stroke-dashoffset:0}}
+@keyframes cl45{0%,25.67%{stroke-dashoffset:1}29.67%,100%{stroke-dashoffset:0}}
 .cl45{stroke-dasharray:1;stroke-dashoffset:1;animation:cl45 30.0s linear infinite}
-@keyframes cl47{0%,26.08%{stroke-dashoffset:1}30.08%,100%{stroke-dashoffset:0}}
+@keyframes cl47{0%,25.67%{stroke-dashoffset:1}29.67%,100%{stroke-dashoffset:0}}
 .cl47{stroke-dasharray:1;stroke-dashoffset:1;animation:cl47 30.0s linear infinite}
-@keyframes cl49{0%,26.08%{stroke-dashoffset:1}30.08%,100%{stroke-dashoffset:0}}
+@keyframes cl49{0%,25.67%{stroke-dashoffset:1}29.67%,100%{stroke-dashoffset:0}}
 .cl49{stroke-dasharray:1;stroke-dashoffset:1;animation:cl49 30.0s linear infinite}
-@keyframes ml51{0%,28.08%{opacity:0}32.08%,100%{opacity:1}}
+@keyframes ml51{0%,27.67%{opacity:0}31.67%,100%{opacity:1}}
 .ml51{animation:ml51 30.0s linear infinite}
-@keyframes cl53{0%,36.46%{stroke-dashoffset:1}40.46%,100%{stroke-dashoffset:0}}
+@keyframes cl53{0%,35.75%{stroke-dashoffset:1}39.75%,100%{stroke-dashoffset:0}}
 .cl53{stroke-dasharray:1;stroke-dashoffset:1;animation:cl53 30.0s linear infinite}
-@keyframes cl55{0%,36.46%{stroke-dashoffset:1}40.46%,100%{stroke-dashoffset:0}}
+@keyframes cl55{0%,35.75%{stroke-dashoffset:1}39.75%,100%{stroke-dashoffset:0}}
 .cl55{stroke-dasharray:1;stroke-dashoffset:1;animation:cl55 30.0s linear infinite}
-@keyframes cl57{0%,36.46%{stroke-dashoffset:1}40.46%,100%{stroke-dashoffset:0}}
+@keyframes cl57{0%,35.75%{stroke-dashoffset:1}39.75%,100%{stroke-dashoffset:0}}
 .cl57{stroke-dasharray:1;stroke-dashoffset:1;animation:cl57 30.0s linear infinite}
-@keyframes cl59{0%,36.46%{stroke-dashoffset:1}40.46%,100%{stroke-dashoffset:0}}
+@keyframes cl59{0%,35.75%{stroke-dashoffset:1}39.75%,100%{stroke-dashoffset:0}}
 .cl59{stroke-dasharray:1;stroke-dashoffset:1;animation:cl59 30.0s linear infinite}
-@keyframes cl61{0%,36.46%{stroke-dashoffset:1}40.46%,100%{stroke-dashoffset:0}}
+@keyframes cl61{0%,35.75%{stroke-dashoffset:1}39.75%,100%{stroke-dashoffset:0}}
 .cl61{stroke-dasharray:1;stroke-dashoffset:1;animation:cl61 30.0s linear infinite}
-@keyframes cl63{0%,36.46%{stroke-dashoffset:1}40.46%,100%{stroke-dashoffset:0}}
+@keyframes cl63{0%,35.75%{stroke-dashoffset:1}39.75%,100%{stroke-dashoffset:0}}
 .cl63{stroke-dasharray:1;stroke-dashoffset:1;animation:cl63 30.0s linear infinite}
-@keyframes cl65{0%,36.46%{stroke-dashoffset:1}40.46%,100%{stroke-dashoffset:0}}
+@keyframes cl65{0%,35.75%{stroke-dashoffset:1}39.75%,100%{stroke-dashoffset:0}}
 .cl65{stroke-dasharray:1;stroke-dashoffset:1;animation:cl65 30.0s linear infinite}
-@keyframes cl67{0%,36.46%{stroke-dashoffset:1}40.46%,100%{stroke-dashoffset:0}}
+@keyframes cl67{0%,35.75%{stroke-dashoffset:1}39.75%,100%{stroke-dashoffset:0}}
 .cl67{stroke-dasharray:1;stroke-dashoffset:1;animation:cl67 30.0s linear infinite}
-@keyframes cl69{0%,36.46%{stroke-dashoffset:1}40.46%,100%{stroke-dashoffset:0}}
+@keyframes cl69{0%,35.75%{stroke-dashoffset:1}39.75%,100%{stroke-dashoffset:0}}
 .cl69{stroke-dasharray:1;stroke-dashoffset:1;animation:cl69 30.0s linear infinite}
-@keyframes cl71{0%,36.46%{stroke-dashoffset:1}40.46%,100%{stroke-dashoffset:0}}
+@keyframes cl71{0%,35.75%{stroke-dashoffset:1}39.75%,100%{stroke-dashoffset:0}}
 .cl71{stroke-dasharray:1;stroke-dashoffset:1;animation:cl71 30.0s linear infinite}
-@keyframes cl73{0%,36.46%{stroke-dashoffset:1}40.46%,100%{stroke-dashoffset:0}}
+@keyframes cl73{0%,35.75%{stroke-dashoffset:1}39.75%,100%{stroke-dashoffset:0}}
 .cl73{stroke-dasharray:1;stroke-dashoffset:1;animation:cl73 30.0s linear infinite}
-@keyframes ml75{0%,38.46%{opacity:0}42.46%,100%{opacity:1}}
+@keyframes ml75{0%,37.75%{opacity:0}41.75%,100%{opacity:1}}
 .ml75{animation:ml75 30.0s linear infinite}
-@keyframes cl77{0%,43.87%{stroke-dashoffset:1}47.87%,100%{stroke-dashoffset:0}}
+@keyframes cl77{0%,42.95%{stroke-dashoffset:1}46.95%,100%{stroke-dashoffset:0}}
 .cl77{stroke-dasharray:1;stroke-dashoffset:1;animation:cl77 30.0s linear infinite}
-@keyframes cl79{0%,43.87%{stroke-dashoffset:1}47.87%,100%{stroke-dashoffset:0}}
+@keyframes cl79{0%,42.95%{stroke-dashoffset:1}46.95%,100%{stroke-dashoffset:0}}
 .cl79{stroke-dasharray:1;stroke-dashoffset:1;animation:cl79 30.0s linear infinite}
-@keyframes cl81{0%,43.87%{stroke-dashoffset:1}47.87%,100%{stroke-dashoffset:0}}
+@keyframes cl81{0%,42.95%{stroke-dashoffset:1}46.95%,100%{stroke-dashoffset:0}}
 .cl81{stroke-dasharray:1;stroke-dashoffset:1;animation:cl81 30.0s linear infinite}
-@keyframes cl83{0%,43.87%{stroke-dashoffset:1}47.87%,100%{stroke-dashoffset:0}}
+@keyframes cl83{0%,42.95%{stroke-dashoffset:1}46.95%,100%{stroke-dashoffset:0}}
 .cl83{stroke-dasharray:1;stroke-dashoffset:1;animation:cl83 30.0s linear infinite}
-@keyframes cl85{0%,43.87%{stroke-dashoffset:1}47.87%,100%{stroke-dashoffset:0}}
+@keyframes cl85{0%,42.95%{stroke-dashoffset:1}46.95%,100%{stroke-dashoffset:0}}
 .cl85{stroke-dasharray:1;stroke-dashoffset:1;animation:cl85 30.0s linear infinite}
-@keyframes cl87{0%,43.87%{stroke-dashoffset:1}47.87%,100%{stroke-dashoffset:0}}
+@keyframes cl87{0%,42.95%{stroke-dashoffset:1}46.95%,100%{stroke-dashoffset:0}}
 .cl87{stroke-dasharray:1;stroke-dashoffset:1;animation:cl87 30.0s linear infinite}
-@keyframes cl89{0%,43.87%{stroke-dashoffset:1}47.87%,100%{stroke-dashoffset:0}}
+@keyframes cl89{0%,42.95%{stroke-dashoffset:1}46.95%,100%{stroke-dashoffset:0}}
 .cl89{stroke-dasharray:1;stroke-dashoffset:1;animation:cl89 30.0s linear infinite}
-@keyframes cl91{0%,43.87%{stroke-dashoffset:1}47.87%,100%{stroke-dashoffset:0}}
+@keyframes cl91{0%,42.95%{stroke-dashoffset:1}46.95%,100%{stroke-dashoffset:0}}
 .cl91{stroke-dasharray:1;stroke-dashoffset:1;animation:cl91 30.0s linear infinite}
-@keyframes cl93{0%,43.87%{stroke-dashoffset:1}47.87%,100%{stroke-dashoffset:0}}
+@keyframes cl93{0%,42.95%{stroke-dashoffset:1}46.95%,100%{stroke-dashoffset:0}}
 .cl93{stroke-dasharray:1;stroke-dashoffset:1;animation:cl93 30.0s linear infinite}
-@keyframes cl95{0%,43.87%{stroke-dashoffset:1}47.87%,100%{stroke-dashoffset:0}}
+@keyframes cl95{0%,42.95%{stroke-dashoffset:1}46.95%,100%{stroke-dashoffset:0}}
 .cl95{stroke-dasharray:1;stroke-dashoffset:1;animation:cl95 30.0s linear infinite}
-@keyframes cl97{0%,43.87%{stroke-dashoffset:1}47.87%,100%{stroke-dashoffset:0}}
+@keyframes cl97{0%,42.95%{stroke-dashoffset:1}46.95%,100%{stroke-dashoffset:0}}
 .cl97{stroke-dasharray:1;stroke-dashoffset:1;animation:cl97 30.0s linear infinite}
-@keyframes cl99{0%,43.87%{stroke-dashoffset:1}47.87%,100%{stroke-dashoffset:0}}
+@keyframes cl99{0%,42.95%{stroke-dashoffset:1}46.95%,100%{stroke-dashoffset:0}}
 .cl99{stroke-dasharray:1;stroke-dashoffset:1;animation:cl99 30.0s linear infinite}
-@keyframes cl101{0%,43.87%{stroke-dashoffset:1}47.87%,100%{stroke-dashoffset:0}}
+@keyframes cl101{0%,42.95%{stroke-dashoffset:1}46.95%,100%{stroke-dashoffset:0}}
 .cl101{stroke-dasharray:1;stroke-dashoffset:1;animation:cl101 30.0s linear infinite}
-@keyframes cl103{0%,43.87%{stroke-dashoffset:1}47.87%,100%{stroke-dashoffset:0}}
+@keyframes cl103{0%,42.95%{stroke-dashoffset:1}46.95%,100%{stroke-dashoffset:0}}
 .cl103{stroke-dasharray:1;stroke-dashoffset:1;animation:cl103 30.0s linear infinite}
-@keyframes cl105{0%,43.87%{stroke-dashoffset:1}47.87%,100%{stroke-dashoffset:0}}
+@keyframes cl105{0%,42.95%{stroke-dashoffset:1}46.95%,100%{stroke-dashoffset:0}}
 .cl105{stroke-dasharray:1;stroke-dashoffset:1;animation:cl105 30.0s linear infinite}
-@keyframes cl107{0%,43.87%{stroke-dashoffset:1}47.87%,100%{stroke-dashoffset:0}}
+@keyframes cl107{0%,42.95%{stroke-dashoffset:1}46.95%,100%{stroke-dashoffset:0}}
 .cl107{stroke-dasharray:1;stroke-dashoffset:1;animation:cl107 30.0s linear infinite}
-@keyframes cl109{0%,43.87%{stroke-dashoffset:1}47.87%,100%{stroke-dashoffset:0}}
+@keyframes cl109{0%,42.95%{stroke-dashoffset:1}46.95%,100%{stroke-dashoffset:0}}
 .cl109{stroke-dasharray:1;stroke-dashoffset:1;animation:cl109 30.0s linear infinite}
-@keyframes cl111{0%,43.87%{stroke-dashoffset:1}47.87%,100%{stroke-dashoffset:0}}
+@keyframes cl111{0%,42.95%{stroke-dashoffset:1}46.95%,100%{stroke-dashoffset:0}}
 .cl111{stroke-dasharray:1;stroke-dashoffset:1;animation:cl111 30.0s linear infinite}
-@keyframes cl113{0%,43.87%{stroke-dashoffset:1}47.87%,100%{stroke-dashoffset:0}}
+@keyframes cl113{0%,42.95%{stroke-dashoffset:1}46.95%,100%{stroke-dashoffset:0}}
 .cl113{stroke-dasharray:1;stroke-dashoffset:1;animation:cl113 30.0s linear infinite}
-@keyframes cl115{0%,43.87%{stroke-dashoffset:1}47.87%,100%{stroke-dashoffset:0}}
+@keyframes cl115{0%,42.95%{stroke-dashoffset:1}46.95%,100%{stroke-dashoffset:0}}
 .cl115{stroke-dasharray:1;stroke-dashoffset:1;animation:cl115 30.0s linear infinite}
-@keyframes cl117{0%,43.87%{stroke-dashoffset:1}47.87%,100%{stroke-dashoffset:0}}
+@keyframes cl117{0%,42.95%{stroke-dashoffset:1}46.95%,100%{stroke-dashoffset:0}}
 .cl117{stroke-dasharray:1;stroke-dashoffset:1;animation:cl117 30.0s linear infinite}
-@keyframes cl119{0%,43.87%{stroke-dashoffset:1}47.87%,100%{stroke-dashoffset:0}}
+@keyframes cl119{0%,42.95%{stroke-dashoffset:1}46.95%,100%{stroke-dashoffset:0}}
 .cl119{stroke-dasharray:1;stroke-dashoffset:1;animation:cl119 30.0s linear infinite}
-@keyframes ml121{0%,45.87%{opacity:0}49.87%,100%{opacity:1}}
+@keyframes ml121{0%,44.95%{opacity:0}48.95%,100%{opacity:1}}
 .ml121{animation:ml121 30.0s linear infinite}
-@keyframes cl123{0%,53.72%{stroke-dashoffset:1}57.72%,100%{stroke-dashoffset:0}}
+@keyframes cl123{0%,52.51%{stroke-dashoffset:1}56.51%,100%{stroke-dashoffset:0}}
 .cl123{stroke-dasharray:1;stroke-dashoffset:1;animation:cl123 30.0s linear infinite}
-@keyframes cl125{0%,53.72%{stroke-dashoffset:1}57.72%,100%{stroke-dashoffset:0}}
+@keyframes cl125{0%,52.51%{stroke-dashoffset:1}56.51%,100%{stroke-dashoffset:0}}
 .cl125{stroke-dasharray:1;stroke-dashoffset:1;animation:cl125 30.0s linear infinite}
-@keyframes cl127{0%,53.72%{stroke-dashoffset:1}57.72%,100%{stroke-dashoffset:0}}
+@keyframes cl127{0%,52.51%{stroke-dashoffset:1}56.51%,100%{stroke-dashoffset:0}}
 .cl127{stroke-dasharray:1;stroke-dashoffset:1;animation:cl127 30.0s linear infinite}
-@keyframes cl129{0%,53.72%{stroke-dashoffset:1}57.72%,100%{stroke-dashoffset:0}}
+@keyframes cl129{0%,52.51%{stroke-dashoffset:1}56.51%,100%{stroke-dashoffset:0}}
 .cl129{stroke-dasharray:1;stroke-dashoffset:1;animation:cl129 30.0s linear infinite}
-@keyframes cl131{0%,53.72%{stroke-dashoffset:1}57.72%,100%{stroke-dashoffset:0}}
+@keyframes cl131{0%,52.51%{stroke-dashoffset:1}56.51%,100%{stroke-dashoffset:0}}
 .cl131{stroke-dasharray:1;stroke-dashoffset:1;animation:cl131 30.0s linear infinite}
-@keyframes cl133{0%,53.72%{stroke-dashoffset:1}57.72%,100%{stroke-dashoffset:0}}
+@keyframes cl133{0%,52.51%{stroke-dashoffset:1}56.51%,100%{stroke-dashoffset:0}}
 .cl133{stroke-dasharray:1;stroke-dashoffset:1;animation:cl133 30.0s linear infinite}
-@keyframes cl135{0%,53.72%{stroke-dashoffset:1}57.72%,100%{stroke-dashoffset:0}}
+@keyframes cl135{0%,52.51%{stroke-dashoffset:1}56.51%,100%{stroke-dashoffset:0}}
 .cl135{stroke-dasharray:1;stroke-dashoffset:1;animation:cl135 30.0s linear infinite}
-@keyframes cl137{0%,53.72%{stroke-dashoffset:1}57.72%,100%{stroke-dashoffset:0}}
+@keyframes cl137{0%,52.51%{stroke-dashoffset:1}56.51%,100%{stroke-dashoffset:0}}
 .cl137{stroke-dasharray:1;stroke-dashoffset:1;animation:cl137 30.0s linear infinite}
-@keyframes cl139{0%,53.72%{stroke-dashoffset:1}57.72%,100%{stroke-dashoffset:0}}
+@keyframes cl139{0%,52.51%{stroke-dashoffset:1}56.51%,100%{stroke-dashoffset:0}}
 .cl139{stroke-dasharray:1;stroke-dashoffset:1;animation:cl139 30.0s linear infinite}
-@keyframes cl141{0%,53.72%{stroke-dashoffset:1}57.72%,100%{stroke-dashoffset:0}}
+@keyframes cl141{0%,52.51%{stroke-dashoffset:1}56.51%,100%{stroke-dashoffset:0}}
 .cl141{stroke-dasharray:1;stroke-dashoffset:1;animation:cl141 30.0s linear infinite}
-@keyframes cl143{0%,53.72%{stroke-dashoffset:1}57.72%,100%{stroke-dashoffset:0}}
+@keyframes cl143{0%,52.51%{stroke-dashoffset:1}56.51%,100%{stroke-dashoffset:0}}
 .cl143{stroke-dasharray:1;stroke-dashoffset:1;animation:cl143 30.0s linear infinite}
-@keyframes cl145{0%,53.72%{stroke-dashoffset:1}57.72%,100%{stroke-dashoffset:0}}
+@keyframes cl145{0%,52.51%{stroke-dashoffset:1}56.51%,100%{stroke-dashoffset:0}}
 .cl145{stroke-dasharray:1;stroke-dashoffset:1;animation:cl145 30.0s linear infinite}
-@keyframes cl147{0%,53.72%{stroke-dashoffset:1}57.72%,100%{stroke-dashoffset:0}}
+@keyframes cl147{0%,52.51%{stroke-dashoffset:1}56.51%,100%{stroke-dashoffset:0}}
 .cl147{stroke-dasharray:1;stroke-dashoffset:1;animation:cl147 30.0s linear infinite}
-@keyframes cl149{0%,53.72%{stroke-dashoffset:1}57.72%,100%{stroke-dashoffset:0}}
+@keyframes cl149{0%,52.51%{stroke-dashoffset:1}56.51%,100%{stroke-dashoffset:0}}
 .cl149{stroke-dasharray:1;stroke-dashoffset:1;animation:cl149 30.0s linear infinite}
-@keyframes cl151{0%,53.72%{stroke-dashoffset:1}57.72%,100%{stroke-dashoffset:0}}
+@keyframes cl151{0%,52.51%{stroke-dashoffset:1}56.51%,100%{stroke-dashoffset:0}}
 .cl151{stroke-dasharray:1;stroke-dashoffset:1;animation:cl151 30.0s linear infinite}
-@keyframes cl153{0%,53.72%{stroke-dashoffset:1}57.72%,100%{stroke-dashoffset:0}}
+@keyframes cl153{0%,52.51%{stroke-dashoffset:1}56.51%,100%{stroke-dashoffset:0}}
 .cl153{stroke-dasharray:1;stroke-dashoffset:1;animation:cl153 30.0s linear infinite}
-@keyframes ml155{0%,55.72%{opacity:0}59.72%,100%{opacity:1}}
+@keyframes ml155{0%,54.51%{opacity:0}58.51%,100%{opacity:1}}
 .ml155{animation:ml155 30.0s linear infinite}
-@keyframes cl157{0%,61.66%{stroke-dashoffset:1}65.66%,100%{stroke-dashoffset:0}}
+@keyframes cl157{0%,60.23%{stroke-dashoffset:1}64.23%,100%{stroke-dashoffset:0}}
 .cl157{stroke-dasharray:1;stroke-dashoffset:1;animation:cl157 30.0s linear infinite}
-@keyframes cl159{0%,61.66%{stroke-dashoffset:1}65.66%,100%{stroke-dashoffset:0}}
+@keyframes cl159{0%,60.23%{stroke-dashoffset:1}64.23%,100%{stroke-dashoffset:0}}
 .cl159{stroke-dasharray:1;stroke-dashoffset:1;animation:cl159 30.0s linear infinite}
-@keyframes cl161{0%,61.66%{stroke-dashoffset:1}65.66%,100%{stroke-dashoffset:0}}
+@keyframes cl161{0%,60.23%{stroke-dashoffset:1}64.23%,100%{stroke-dashoffset:0}}
 .cl161{stroke-dasharray:1;stroke-dashoffset:1;animation:cl161 30.0s linear infinite}
-@keyframes cl163{0%,61.66%{stroke-dashoffset:1}65.66%,100%{stroke-dashoffset:0}}
+@keyframes cl163{0%,60.23%{stroke-dashoffset:1}64.23%,100%{stroke-dashoffset:0}}
 .cl163{stroke-dasharray:1;stroke-dashoffset:1;animation:cl163 30.0s linear infinite}
-@keyframes cl165{0%,61.66%{stroke-dashoffset:1}65.66%,100%{stroke-dashoffset:0}}
+@keyframes cl165{0%,60.23%{stroke-dashoffset:1}64.23%,100%{stroke-dashoffset:0}}
 .cl165{stroke-dasharray:1;stroke-dashoffset:1;animation:cl165 30.0s linear infinite}
-@keyframes cl167{0%,61.66%{stroke-dashoffset:1}65.66%,100%{stroke-dashoffset:0}}
+@keyframes cl167{0%,60.23%{stroke-dashoffset:1}64.23%,100%{stroke-dashoffset:0}}
 .cl167{stroke-dasharray:1;stroke-dashoffset:1;animation:cl167 30.0s linear infinite}
-@keyframes cl169{0%,61.66%{stroke-dashoffset:1}65.66%,100%{stroke-dashoffset:0}}
+@keyframes cl169{0%,60.23%{stroke-dashoffset:1}64.23%,100%{stroke-dashoffset:0}}
 .cl169{stroke-dasharray:1;stroke-dashoffset:1;animation:cl169 30.0s linear infinite}
-@keyframes cl171{0%,61.66%{stroke-dashoffset:1}65.66%,100%{stroke-dashoffset:0}}
+@keyframes cl171{0%,60.23%{stroke-dashoffset:1}64.23%,100%{stroke-dashoffset:0}}
 .cl171{stroke-dasharray:1;stroke-dashoffset:1;animation:cl171 30.0s linear infinite}
-@keyframes cl173{0%,61.66%{stroke-dashoffset:1}65.66%,100%{stroke-dashoffset:0}}
+@keyframes cl173{0%,60.23%{stroke-dashoffset:1}64.23%,100%{stroke-dashoffset:0}}
 .cl173{stroke-dasharray:1;stroke-dashoffset:1;animation:cl173 30.0s linear infinite}
-@keyframes cl175{0%,61.66%{stroke-dashoffset:1}65.66%,100%{stroke-dashoffset:0}}
+@keyframes cl175{0%,60.23%{stroke-dashoffset:1}64.23%,100%{stroke-dashoffset:0}}
 .cl175{stroke-dasharray:1;stroke-dashoffset:1;animation:cl175 30.0s linear infinite}
-@keyframes cl177{0%,61.66%{stroke-dashoffset:1}65.66%,100%{stroke-dashoffset:0}}
+@keyframes cl177{0%,60.23%{stroke-dashoffset:1}64.23%,100%{stroke-dashoffset:0}}
 .cl177{stroke-dasharray:1;stroke-dashoffset:1;animation:cl177 30.0s linear infinite}
-@keyframes cl179{0%,61.66%{stroke-dashoffset:1}65.66%,100%{stroke-dashoffset:0}}
+@keyframes cl179{0%,60.23%{stroke-dashoffset:1}64.23%,100%{stroke-dashoffset:0}}
 .cl179{stroke-dasharray:1;stroke-dashoffset:1;animation:cl179 30.0s linear infinite}
-@keyframes cl181{0%,61.66%{stroke-dashoffset:1}65.66%,100%{stroke-dashoffset:0}}
+@keyframes cl181{0%,60.23%{stroke-dashoffset:1}64.23%,100%{stroke-dashoffset:0}}
 .cl181{stroke-dasharray:1;stroke-dashoffset:1;animation:cl181 30.0s linear infinite}
-@keyframes cl183{0%,61.66%{stroke-dashoffset:1}65.66%,100%{stroke-dashoffset:0}}
+@keyframes cl183{0%,60.23%{stroke-dashoffset:1}64.23%,100%{stroke-dashoffset:0}}
 .cl183{stroke-dasharray:1;stroke-dashoffset:1;animation:cl183 30.0s linear infinite}
-@keyframes cl185{0%,61.66%{stroke-dashoffset:1}65.66%,100%{stroke-dashoffset:0}}
+@keyframes cl185{0%,60.23%{stroke-dashoffset:1}64.23%,100%{stroke-dashoffset:0}}
 .cl185{stroke-dasharray:1;stroke-dashoffset:1;animation:cl185 30.0s linear infinite}
-@keyframes cl187{0%,61.66%{stroke-dashoffset:1}65.66%,100%{stroke-dashoffset:0}}
+@keyframes cl187{0%,60.23%{stroke-dashoffset:1}64.23%,100%{stroke-dashoffset:0}}
 .cl187{stroke-dasharray:1;stroke-dashoffset:1;animation:cl187 30.0s linear infinite}
-@keyframes ml189{0%,63.66%{opacity:0}67.66%,100%{opacity:1}}
+@keyframes ml189{0%,62.23%{opacity:0}66.23%,100%{opacity:1}}
 .ml189{animation:ml189 30.0s linear infinite}
-@keyframes cl191{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl191{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl191{stroke-dasharray:1;stroke-dashoffset:1;animation:cl191 30.0s linear infinite}
-@keyframes cl193{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl193{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl193{stroke-dasharray:1;stroke-dashoffset:1;animation:cl193 30.0s linear infinite}
-@keyframes cl195{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl195{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl195{stroke-dasharray:1;stroke-dashoffset:1;animation:cl195 30.0s linear infinite}
-@keyframes cl197{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl197{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl197{stroke-dasharray:1;stroke-dashoffset:1;animation:cl197 30.0s linear infinite}
-@keyframes cl199{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl199{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl199{stroke-dasharray:1;stroke-dashoffset:1;animation:cl199 30.0s linear infinite}
-@keyframes cl201{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl201{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl201{stroke-dasharray:1;stroke-dashoffset:1;animation:cl201 30.0s linear infinite}
-@keyframes cl203{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl203{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl203{stroke-dasharray:1;stroke-dashoffset:1;animation:cl203 30.0s linear infinite}
-@keyframes cl205{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl205{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl205{stroke-dasharray:1;stroke-dashoffset:1;animation:cl205 30.0s linear infinite}
-@keyframes cl207{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl207{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl207{stroke-dasharray:1;stroke-dashoffset:1;animation:cl207 30.0s linear infinite}
-@keyframes cl209{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl209{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl209{stroke-dasharray:1;stroke-dashoffset:1;animation:cl209 30.0s linear infinite}
-@keyframes cl211{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl211{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl211{stroke-dasharray:1;stroke-dashoffset:1;animation:cl211 30.0s linear infinite}
-@keyframes cl213{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl213{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl213{stroke-dasharray:1;stroke-dashoffset:1;animation:cl213 30.0s linear infinite}
-@keyframes cl215{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl215{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl215{stroke-dasharray:1;stroke-dashoffset:1;animation:cl215 30.0s linear infinite}
-@keyframes cl217{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl217{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl217{stroke-dasharray:1;stroke-dashoffset:1;animation:cl217 30.0s linear infinite}
-@keyframes cl219{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl219{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl219{stroke-dasharray:1;stroke-dashoffset:1;animation:cl219 30.0s linear infinite}
-@keyframes cl221{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl221{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl221{stroke-dasharray:1;stroke-dashoffset:1;animation:cl221 30.0s linear infinite}
-@keyframes cl223{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl223{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl223{stroke-dasharray:1;stroke-dashoffset:1;animation:cl223 30.0s linear infinite}
-@keyframes cl225{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl225{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl225{stroke-dasharray:1;stroke-dashoffset:1;animation:cl225 30.0s linear infinite}
-@keyframes cl227{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl227{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl227{stroke-dasharray:1;stroke-dashoffset:1;animation:cl227 30.0s linear infinite}
-@keyframes cl229{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl229{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl229{stroke-dasharray:1;stroke-dashoffset:1;animation:cl229 30.0s linear infinite}
-@keyframes cl231{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl231{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl231{stroke-dasharray:1;stroke-dashoffset:1;animation:cl231 30.0s linear infinite}
-@keyframes cl233{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl233{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl233{stroke-dasharray:1;stroke-dashoffset:1;animation:cl233 30.0s linear infinite}
-@keyframes cl235{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl235{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl235{stroke-dasharray:1;stroke-dashoffset:1;animation:cl235 30.0s linear infinite}
-@keyframes cl237{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl237{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl237{stroke-dasharray:1;stroke-dashoffset:1;animation:cl237 30.0s linear infinite}
-@keyframes cl239{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl239{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl239{stroke-dasharray:1;stroke-dashoffset:1;animation:cl239 30.0s linear infinite}
-@keyframes cl241{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl241{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl241{stroke-dasharray:1;stroke-dashoffset:1;animation:cl241 30.0s linear infinite}
-@keyframes cl243{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl243{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl243{stroke-dasharray:1;stroke-dashoffset:1;animation:cl243 30.0s linear infinite}
-@keyframes cl245{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl245{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl245{stroke-dasharray:1;stroke-dashoffset:1;animation:cl245 30.0s linear infinite}
-@keyframes cl247{0%,69.33%{stroke-dashoffset:1}73.33%,100%{stroke-dashoffset:0}}
+@keyframes cl247{0%,67.69%{stroke-dashoffset:1}71.69%,100%{stroke-dashoffset:0}}
 .cl247{stroke-dasharray:1;stroke-dashoffset:1;animation:cl247 30.0s linear infinite}
-@keyframes ml249{0%,71.33%{opacity:0}75.33%,100%{opacity:1}}
+@keyframes ml249{0%,69.69%{opacity:0}73.69%,100%{opacity:1}}
 .ml249{animation:ml249 30.0s linear infinite}
-@keyframes cl251{0%,76.73%{stroke-dashoffset:1}80.73%,100%{stroke-dashoffset:0}}
+@keyframes cl251{0%,74.88%{stroke-dashoffset:1}78.88%,100%{stroke-dashoffset:0}}
 .cl251{stroke-dasharray:1;stroke-dashoffset:1;animation:cl251 30.0s linear infinite}
-@keyframes cl253{0%,76.73%{stroke-dashoffset:1}80.73%,100%{stroke-dashoffset:0}}
+@keyframes cl253{0%,74.88%{stroke-dashoffset:1}78.88%,100%{stroke-dashoffset:0}}
 .cl253{stroke-dasharray:1;stroke-dashoffset:1;animation:cl253 30.0s linear infinite}
-@keyframes cl255{0%,76.73%{stroke-dashoffset:1}80.73%,100%{stroke-dashoffset:0}}
+@keyframes cl255{0%,74.88%{stroke-dashoffset:1}78.88%,100%{stroke-dashoffset:0}}
 .cl255{stroke-dasharray:1;stroke-dashoffset:1;animation:cl255 30.0s linear infinite}
-@keyframes cl257{0%,76.73%{stroke-dashoffset:1}80.73%,100%{stroke-dashoffset:0}}
+@keyframes cl257{0%,74.88%{stroke-dashoffset:1}78.88%,100%{stroke-dashoffset:0}}
 .cl257{stroke-dasharray:1;stroke-dashoffset:1;animation:cl257 30.0s linear infinite}
-@keyframes cl259{0%,76.73%{stroke-dashoffset:1}80.73%,100%{stroke-dashoffset:0}}
+@keyframes cl259{0%,74.88%{stroke-dashoffset:1}78.88%,100%{stroke-dashoffset:0}}
 .cl259{stroke-dasharray:1;stroke-dashoffset:1;animation:cl259 30.0s linear infinite}
-@keyframes cl261{0%,76.73%{stroke-dashoffset:1}80.73%,100%{stroke-dashoffset:0}}
+@keyframes cl261{0%,74.88%{stroke-dashoffset:1}78.88%,100%{stroke-dashoffset:0}}
 .cl261{stroke-dasharray:1;stroke-dashoffset:1;animation:cl261 30.0s linear infinite}
-@keyframes cl263{0%,76.73%{stroke-dashoffset:1}80.73%,100%{stroke-dashoffset:0}}
+@keyframes cl263{0%,74.88%{stroke-dashoffset:1}78.88%,100%{stroke-dashoffset:0}}
 .cl263{stroke-dasharray:1;stroke-dashoffset:1;animation:cl263 30.0s linear infinite}
-@keyframes cl265{0%,76.73%{stroke-dashoffset:1}80.73%,100%{stroke-dashoffset:0}}
+@keyframes cl265{0%,74.88%{stroke-dashoffset:1}78.88%,100%{stroke-dashoffset:0}}
 .cl265{stroke-dasharray:1;stroke-dashoffset:1;animation:cl265 30.0s linear infinite}
-@keyframes cl267{0%,76.73%{stroke-dashoffset:1}80.73%,100%{stroke-dashoffset:0}}
+@keyframes cl267{0%,74.88%{stroke-dashoffset:1}78.88%,100%{stroke-dashoffset:0}}
 .cl267{stroke-dasharray:1;stroke-dashoffset:1;animation:cl267 30.0s linear infinite}
-@keyframes cl269{0%,76.73%{stroke-dashoffset:1}80.73%,100%{stroke-dashoffset:0}}
+@keyframes cl269{0%,74.88%{stroke-dashoffset:1}78.88%,100%{stroke-dashoffset:0}}
 .cl269{stroke-dasharray:1;stroke-dashoffset:1;animation:cl269 30.0s linear infinite}
-@keyframes cl271{0%,76.73%{stroke-dashoffset:1}80.73%,100%{stroke-dashoffset:0}}
+@keyframes cl271{0%,74.88%{stroke-dashoffset:1}78.88%,100%{stroke-dashoffset:0}}
 .cl271{stroke-dasharray:1;stroke-dashoffset:1;animation:cl271 30.0s linear infinite}
-@keyframes cl273{0%,76.73%{stroke-dashoffset:1}80.73%,100%{stroke-dashoffset:0}}
+@keyframes cl273{0%,74.88%{stroke-dashoffset:1}78.88%,100%{stroke-dashoffset:0}}
 .cl273{stroke-dasharray:1;stroke-dashoffset:1;animation:cl273 30.0s linear infinite}
-@keyframes cl275{0%,76.73%{stroke-dashoffset:1}80.73%,100%{stroke-dashoffset:0}}
+@keyframes cl275{0%,74.88%{stroke-dashoffset:1}78.88%,100%{stroke-dashoffset:0}}
 .cl275{stroke-dasharray:1;stroke-dashoffset:1;animation:cl275 30.0s linear infinite}
-@keyframes cl277{0%,76.73%{stroke-dashoffset:1}80.73%,100%{stroke-dashoffset:0}}
+@keyframes cl277{0%,74.88%{stroke-dashoffset:1}78.88%,100%{stroke-dashoffset:0}}
 .cl277{stroke-dasharray:1;stroke-dashoffset:1;animation:cl277 30.0s linear infinite}
-@keyframes cl279{0%,76.73%{stroke-dashoffset:1}80.73%,100%{stroke-dashoffset:0}}
+@keyframes cl279{0%,74.88%{stroke-dashoffset:1}78.88%,100%{stroke-dashoffset:0}}
 .cl279{stroke-dasharray:1;stroke-dashoffset:1;animation:cl279 30.0s linear infinite}
-@keyframes cl281{0%,76.73%{stroke-dashoffset:1}80.73%,100%{stroke-dashoffset:0}}
+@keyframes cl281{0%,74.88%{stroke-dashoffset:1}78.88%,100%{stroke-dashoffset:0}}
 .cl281{stroke-dasharray:1;stroke-dashoffset:1;animation:cl281 30.0s linear infinite}
-@keyframes ml283{0%,78.73%{opacity:0}82.73%,100%{opacity:1}}
-.ml283{animation:ml283 30.0s linear infinite}
-@keyframes s0{0%,3.94%{opacity:0;transform:scale(.3)}5.94%,100%{opacity:1;transform:scale(1)}}
+@keyframes cl283{0%,74.88%{stroke-dashoffset:1}78.88%,100%{stroke-dashoffset:0}}
+.cl283{stroke-dasharray:1;stroke-dashoffset:1;animation:cl283 30.0s linear infinite}
+@keyframes ml285{0%,76.88%{opacity:0}80.88%,100%{opacity:1}}
+.ml285{animation:ml285 30.0s linear infinite}
+@keyframes s0{0%,3.92%{opacity:0;transform:scale(.3)}5.92%,100%{opacity:1;transform:scale(1)}}
 .s0{animation:s0 30.0s ease-out infinite}
-@keyframes s1{0%,10.14%{opacity:0;transform:scale(.3)}12.14%,100%{opacity:1;transform:scale(1)}}
+@keyframes s1{0%,10.06%{opacity:0;transform:scale(.3)}12.06%,100%{opacity:1;transform:scale(1)}}
 .s1{animation:s1 30.0s ease-out infinite}
-@keyframes s2{0%,11.64%{opacity:0;transform:scale(.3)}13.64%,100%{opacity:1;transform:scale(1)}}
+@keyframes s2{0%,11.52%{opacity:0;transform:scale(.3)}13.52%,100%{opacity:1;transform:scale(1)}}
 .s2{animation:s2 30.0s ease-out infinite}
-@keyframes s3{0%,11.65%{opacity:0;transform:scale(.3)}13.65%,100%{opacity:1;transform:scale(1)}}
+@keyframes s3{0%,11.52%{opacity:0;transform:scale(.3)}13.52%,100%{opacity:1;transform:scale(1)}}
 .s3{animation:s3 30.0s ease-out infinite}
-@keyframes s4{0%,11.65%{opacity:0;transform:scale(.3)}13.65%,100%{opacity:1;transform:scale(1)}}
+@keyframes s4{0%,11.52%{opacity:0;transform:scale(.3)}13.52%,100%{opacity:1;transform:scale(1)}}
 .s4{animation:s4 30.0s ease-out infinite}
-@keyframes s5{0%,13.62%{opacity:0;transform:scale(.3)}15.62%,100%{opacity:1;transform:scale(1)}}
+@keyframes s5{0%,13.44%{opacity:0;transform:scale(.3)}15.44%,100%{opacity:1;transform:scale(1)}}
 .s5{animation:s5 30.0s ease-out infinite}
-@keyframes s6{0%,14.12%{opacity:0;transform:scale(.3)}16.12%,100%{opacity:1;transform:scale(1)}}
+@keyframes s6{0%,13.92%{opacity:0;transform:scale(.3)}15.92%,100%{opacity:1;transform:scale(1)}}
 .s6{animation:s6 30.0s ease-out infinite}
-@keyframes s7{0%,14.12%{opacity:0;transform:scale(.3)}16.12%,100%{opacity:1;transform:scale(1)}}
+@keyframes s7{0%,13.92%{opacity:0;transform:scale(.3)}15.92%,100%{opacity:1;transform:scale(1)}}
 .s7{animation:s7 30.0s ease-out infinite}
-@keyframes s8{0%,14.13%{opacity:0;transform:scale(.3)}16.13%,100%{opacity:1;transform:scale(1)}}
+@keyframes s8{0%,13.93%{opacity:0;transform:scale(.3)}15.93%,100%{opacity:1;transform:scale(1)}}
 .s8{animation:s8 30.0s ease-out infinite}
-@keyframes s9{0%,19.60%{opacity:0;transform:scale(.3)}21.60%,100%{opacity:1;transform:scale(1)}}
+@keyframes s9{0%,19.35%{opacity:0;transform:scale(.3)}21.35%,100%{opacity:1;transform:scale(1)}}
 .s9{animation:s9 30.0s ease-out infinite}
-@keyframes s10{0%,22.04%{opacity:0;transform:scale(.3)}24.04%,100%{opacity:1;transform:scale(1)}}
+@keyframes s10{0%,21.72%{opacity:0;transform:scale(.3)}23.72%,100%{opacity:1;transform:scale(1)}}
 .s10{animation:s10 30.0s ease-out infinite}
-@keyframes s11{0%,22.05%{opacity:0;transform:scale(.3)}24.05%,100%{opacity:1;transform:scale(1)}}
+@keyframes s11{0%,21.73%{opacity:0;transform:scale(.3)}23.73%,100%{opacity:1;transform:scale(1)}}
 .s11{animation:s11 30.0s ease-out infinite}
-@keyframes s12{0%,22.06%{opacity:0;transform:scale(.3)}24.06%,100%{opacity:1;transform:scale(1)}}
+@keyframes s12{0%,21.74%{opacity:0;transform:scale(.3)}23.74%,100%{opacity:1;transform:scale(1)}}
 .s12{animation:s12 30.0s ease-out infinite}
-@keyframes s13{0%,22.06%{opacity:0;transform:scale(.3)}24.06%,100%{opacity:1;transform:scale(1)}}
+@keyframes s13{0%,21.75%{opacity:0;transform:scale(.3)}23.75%,100%{opacity:1;transform:scale(1)}}
 .s13{animation:s13 30.0s ease-out infinite}
-@keyframes s14{0%,24.02%{opacity:0;transform:scale(.3)}26.02%,100%{opacity:1;transform:scale(1)}}
+@keyframes s14{0%,23.65%{opacity:0;transform:scale(.3)}25.65%,100%{opacity:1;transform:scale(1)}}
 .s14{animation:s14 30.0s ease-out infinite}
-@keyframes s15{0%,24.02%{opacity:0;transform:scale(.3)}26.02%,100%{opacity:1;transform:scale(1)}}
+@keyframes s15{0%,23.65%{opacity:0;transform:scale(.3)}25.65%,100%{opacity:1;transform:scale(1)}}
 .s15{animation:s15 30.0s ease-out infinite}
-@keyframes s16{0%,24.03%{opacity:0;transform:scale(.3)}26.03%,100%{opacity:1;transform:scale(1)}}
+@keyframes s16{0%,23.66%{opacity:0;transform:scale(.3)}25.66%,100%{opacity:1;transform:scale(1)}}
 .s16{animation:s16 30.0s ease-out infinite}
-@keyframes s17{0%,23.49%{opacity:0;transform:scale(.3)}25.49%,100%{opacity:1;transform:scale(1)}}
+@keyframes s17{0%,23.14%{opacity:0;transform:scale(.3)}25.14%,100%{opacity:1;transform:scale(1)}}
 .s17{animation:s17 30.0s ease-out infinite}
-@keyframes s18{0%,23.50%{opacity:0;transform:scale(.3)}25.50%,100%{opacity:1;transform:scale(1)}}
+@keyframes s18{0%,23.15%{opacity:0;transform:scale(.3)}25.15%,100%{opacity:1;transform:scale(1)}}
 .s18{animation:s18 30.0s ease-out infinite}
-@keyframes s19{0%,23.51%{opacity:0;transform:scale(.3)}25.51%,100%{opacity:1;transform:scale(1)}}
+@keyframes s19{0%,23.15%{opacity:0;transform:scale(.3)}25.15%,100%{opacity:1;transform:scale(1)}}
 .s19{animation:s19 30.0s ease-out infinite}
-@keyframes s20{0%,25.46%{opacity:0;transform:scale(.3)}27.46%,100%{opacity:1;transform:scale(1)}}
+@keyframes s20{0%,25.05%{opacity:0;transform:scale(.3)}27.05%,100%{opacity:1;transform:scale(1)}}
 .s20{animation:s20 30.0s ease-out infinite}
-@keyframes s21{0%,25.47%{opacity:0;transform:scale(.3)}27.47%,100%{opacity:1;transform:scale(1)}}
+@keyframes s21{0%,25.05%{opacity:0;transform:scale(.3)}27.05%,100%{opacity:1;transform:scale(1)}}
 .s21{animation:s21 30.0s ease-out infinite}
-@keyframes s22{0%,25.47%{opacity:0;transform:scale(.3)}27.47%,100%{opacity:1;transform:scale(1)}}
+@keyframes s22{0%,25.06%{opacity:0;transform:scale(.3)}27.06%,100%{opacity:1;transform:scale(1)}}
 .s22{animation:s22 30.0s ease-out infinite}
-@keyframes s23{0%,25.47%{opacity:0;transform:scale(.3)}27.47%,100%{opacity:1;transform:scale(1)}}
+@keyframes s23{0%,25.06%{opacity:0;transform:scale(.3)}27.06%,100%{opacity:1;transform:scale(1)}}
 .s23{animation:s23 30.0s ease-out infinite}
-@keyframes s24{0%,25.48%{opacity:0;transform:scale(.3)}27.48%,100%{opacity:1;transform:scale(1)}}
+@keyframes s24{0%,25.07%{opacity:0;transform:scale(.3)}27.07%,100%{opacity:1;transform:scale(1)}}
 .s24{animation:s24 30.0s ease-out infinite}
-@keyframes s25{0%,29.45%{opacity:0;transform:scale(.3)}31.45%,100%{opacity:1;transform:scale(1)}}
+@keyframes s25{0%,28.92%{opacity:0;transform:scale(.3)}30.92%,100%{opacity:1;transform:scale(1)}}
 .s25{animation:s25 30.0s ease-out infinite}
-@keyframes s26{0%,29.45%{opacity:0;transform:scale(.3)}31.45%,100%{opacity:1;transform:scale(1)}}
+@keyframes s26{0%,28.92%{opacity:0;transform:scale(.3)}30.92%,100%{opacity:1;transform:scale(1)}}
 .s26{animation:s26 30.0s ease-out infinite}
-@keyframes s27{0%,29.46%{opacity:0;transform:scale(.3)}31.46%,100%{opacity:1;transform:scale(1)}}
+@keyframes s27{0%,28.93%{opacity:0;transform:scale(.3)}30.93%,100%{opacity:1;transform:scale(1)}}
 .s27{animation:s27 30.0s ease-out infinite}
-@keyframes s28{0%,31.42%{opacity:0;transform:scale(.3)}33.42%,100%{opacity:1;transform:scale(1)}}
+@keyframes s28{0%,30.84%{opacity:0;transform:scale(.3)}32.84%,100%{opacity:1;transform:scale(1)}}
 .s28{animation:s28 30.0s ease-out infinite}
-@keyframes s29{0%,31.43%{opacity:0;transform:scale(.3)}33.43%,100%{opacity:1;transform:scale(1)}}
+@keyframes s29{0%,30.85%{opacity:0;transform:scale(.3)}32.85%,100%{opacity:1;transform:scale(1)}}
 .s29{animation:s29 30.0s ease-out infinite}
-@keyframes s30{0%,31.44%{opacity:0;transform:scale(.3)}33.44%,100%{opacity:1;transform:scale(1)}}
+@keyframes s30{0%,30.85%{opacity:0;transform:scale(.3)}32.85%,100%{opacity:1;transform:scale(1)}}
 .s30{animation:s30 30.0s ease-out infinite}
-@keyframes s31{0%,31.92%{opacity:0;transform:scale(.3)}33.92%,100%{opacity:1;transform:scale(1)}}
+@keyframes s31{0%,31.32%{opacity:0;transform:scale(.3)}33.32%,100%{opacity:1;transform:scale(1)}}
 .s31{animation:s31 30.0s ease-out infinite}
-@keyframes s32{0%,33.88%{opacity:0;transform:scale(.3)}35.88%,100%{opacity:1;transform:scale(1)}}
+@keyframes s32{0%,33.23%{opacity:0;transform:scale(.3)}35.23%,100%{opacity:1;transform:scale(1)}}
 .s32{animation:s32 30.0s ease-out infinite}
-@keyframes s33{0%,33.89%{opacity:0;transform:scale(.3)}35.89%,100%{opacity:1;transform:scale(1)}}
+@keyframes s33{0%,33.24%{opacity:0;transform:scale(.3)}35.24%,100%{opacity:1;transform:scale(1)}}
 .s33{animation:s33 30.0s ease-out infinite}
-@keyframes s34{0%,33.90%{opacity:0;transform:scale(.3)}35.90%,100%{opacity:1;transform:scale(1)}}
+@keyframes s34{0%,33.24%{opacity:0;transform:scale(.3)}35.24%,100%{opacity:1;transform:scale(1)}}
 .s34{animation:s34 30.0s ease-out infinite}
-@keyframes s35{0%,35.86%{opacity:0;transform:scale(.3)}37.86%,100%{opacity:1;transform:scale(1)}}
+@keyframes s35{0%,35.15%{opacity:0;transform:scale(.3)}37.15%,100%{opacity:1;transform:scale(1)}}
 .s35{animation:s35 30.0s ease-out infinite}
-@keyframes s36{0%,35.86%{opacity:0;transform:scale(.3)}37.86%,100%{opacity:1;transform:scale(1)}}
+@keyframes s36{0%,35.15%{opacity:0;transform:scale(.3)}37.15%,100%{opacity:1;transform:scale(1)}}
 .s36{animation:s36 30.0s ease-out infinite}
-@keyframes s37{0%,35.41%{opacity:0;transform:scale(.3)}37.41%,100%{opacity:1;transform:scale(1)}}
+@keyframes s37{0%,34.71%{opacity:0;transform:scale(.3)}36.71%,100%{opacity:1;transform:scale(1)}}
 .s37{animation:s37 30.0s ease-out infinite}
-@keyframes s38{0%,35.41%{opacity:0;transform:scale(.3)}37.41%,100%{opacity:1;transform:scale(1)}}
+@keyframes s38{0%,34.72%{opacity:0;transform:scale(.3)}36.72%,100%{opacity:1;transform:scale(1)}}
 .s38{animation:s38 30.0s ease-out infinite}
-@keyframes s39{0%,37.37%{opacity:0;transform:scale(.3)}39.37%,100%{opacity:1;transform:scale(1)}}
+@keyframes s39{0%,36.62%{opacity:0;transform:scale(.3)}38.62%,100%{opacity:1;transform:scale(1)}}
 .s39{animation:s39 30.0s ease-out infinite}
-@keyframes s40{0%,37.38%{opacity:0;transform:scale(.3)}39.38%,100%{opacity:1;transform:scale(1)}}
+@keyframes s40{0%,36.62%{opacity:0;transform:scale(.3)}38.62%,100%{opacity:1;transform:scale(1)}}
 .s40{animation:s40 30.0s ease-out infinite}
-@keyframes s41{0%,37.39%{opacity:0;transform:scale(.3)}39.39%,100%{opacity:1;transform:scale(1)}}
+@keyframes s41{0%,36.64%{opacity:0;transform:scale(.3)}38.64%,100%{opacity:1;transform:scale(1)}}
 .s41{animation:s41 30.0s ease-out infinite}
-@keyframes s42{0%,37.88%{opacity:0;transform:scale(.3)}39.88%,100%{opacity:1;transform:scale(1)}}
+@keyframes s42{0%,37.11%{opacity:0;transform:scale(.3)}39.11%,100%{opacity:1;transform:scale(1)}}
 .s42{animation:s42 30.0s ease-out infinite}
-@keyframes s43{0%,38.82%{opacity:0;transform:scale(.3)}40.82%,100%{opacity:1;transform:scale(1)}}
+@keyframes s43{0%,38.02%{opacity:0;transform:scale(.3)}40.02%,100%{opacity:1;transform:scale(1)}}
 .s43{animation:s43 30.0s ease-out infinite}
-@keyframes s44{0%,38.82%{opacity:0;transform:scale(.3)}40.82%,100%{opacity:1;transform:scale(1)}}
+@keyframes s44{0%,38.03%{opacity:0;transform:scale(.3)}40.03%,100%{opacity:1;transform:scale(1)}}
 .s44{animation:s44 30.0s ease-out infinite}
-@keyframes s45{0%,38.82%{opacity:0;transform:scale(.3)}40.82%,100%{opacity:1;transform:scale(1)}}
+@keyframes s45{0%,38.03%{opacity:0;transform:scale(.3)}40.03%,100%{opacity:1;transform:scale(1)}}
 .s45{animation:s45 30.0s ease-out infinite}
-@keyframes s46{0%,38.84%{opacity:0;transform:scale(.3)}40.84%,100%{opacity:1;transform:scale(1)}}
+@keyframes s46{0%,38.04%{opacity:0;transform:scale(.3)}40.04%,100%{opacity:1;transform:scale(1)}}
 .s46{animation:s46 30.0s ease-out infinite}
-@keyframes s47{0%,38.84%{opacity:0;transform:scale(.3)}40.84%,100%{opacity:1;transform:scale(1)}}
+@keyframes s47{0%,38.05%{opacity:0;transform:scale(.3)}40.05%,100%{opacity:1;transform:scale(1)}}
 .s47{animation:s47 30.0s ease-out infinite}
-@keyframes s48{0%,40.80%{opacity:0;transform:scale(.3)}42.80%,100%{opacity:1;transform:scale(1)}}
+@keyframes s48{0%,39.95%{opacity:0;transform:scale(.3)}41.95%,100%{opacity:1;transform:scale(1)}}
 .s48{animation:s48 30.0s ease-out infinite}
-@keyframes s49{0%,41.28%{opacity:0;transform:scale(.3)}43.28%,100%{opacity:1;transform:scale(1)}}
+@keyframes s49{0%,40.42%{opacity:0;transform:scale(.3)}42.42%,100%{opacity:1;transform:scale(1)}}
 .s49{animation:s49 30.0s ease-out infinite}
-@keyframes s50{0%,41.29%{opacity:0;transform:scale(.3)}43.29%,100%{opacity:1;transform:scale(1)}}
+@keyframes s50{0%,40.42%{opacity:0;transform:scale(.3)}42.42%,100%{opacity:1;transform:scale(1)}}
 .s50{animation:s50 30.0s ease-out infinite}
-@keyframes s51{0%,41.29%{opacity:0;transform:scale(.3)}43.29%,100%{opacity:1;transform:scale(1)}}
+@keyframes s51{0%,40.43%{opacity:0;transform:scale(.3)}42.43%,100%{opacity:1;transform:scale(1)}}
 .s51{animation:s51 30.0s ease-out infinite}
-@keyframes s52{0%,41.29%{opacity:0;transform:scale(.3)}43.29%,100%{opacity:1;transform:scale(1)}}
+@keyframes s52{0%,40.43%{opacity:0;transform:scale(.3)}42.43%,100%{opacity:1;transform:scale(1)}}
 .s52{animation:s52 30.0s ease-out infinite}
-@keyframes s53{0%,41.30%{opacity:0;transform:scale(.3)}43.30%,100%{opacity:1;transform:scale(1)}}
+@keyframes s53{0%,40.43%{opacity:0;transform:scale(.3)}42.43%,100%{opacity:1;transform:scale(1)}}
 .s53{animation:s53 30.0s ease-out infinite}
-@keyframes s54{0%,41.30%{opacity:0;transform:scale(.3)}43.30%,100%{opacity:1;transform:scale(1)}}
+@keyframes s54{0%,40.44%{opacity:0;transform:scale(.3)}42.44%,100%{opacity:1;transform:scale(1)}}
 .s54{animation:s54 30.0s ease-out infinite}
-@keyframes s55{0%,43.26%{opacity:0;transform:scale(.3)}45.26%,100%{opacity:1;transform:scale(1)}}
+@keyframes s55{0%,42.34%{opacity:0;transform:scale(.3)}44.34%,100%{opacity:1;transform:scale(1)}}
 .s55{animation:s55 30.0s ease-out infinite}
-@keyframes s56{0%,43.26%{opacity:0;transform:scale(.3)}45.26%,100%{opacity:1;transform:scale(1)}}
+@keyframes s56{0%,42.34%{opacity:0;transform:scale(.3)}44.34%,100%{opacity:1;transform:scale(1)}}
 .s56{animation:s56 30.0s ease-out infinite}
-@keyframes s57{0%,43.27%{opacity:0;transform:scale(.3)}45.27%,100%{opacity:1;transform:scale(1)}}
+@keyframes s57{0%,42.35%{opacity:0;transform:scale(.3)}44.35%,100%{opacity:1;transform:scale(1)}}
 .s57{animation:s57 30.0s ease-out infinite}
-@keyframes s58{0%,43.27%{opacity:0;transform:scale(.3)}45.27%,100%{opacity:1;transform:scale(1)}}
+@keyframes s58{0%,42.35%{opacity:0;transform:scale(.3)}44.35%,100%{opacity:1;transform:scale(1)}}
 .s58{animation:s58 30.0s ease-out infinite}
-@keyframes s59{0%,42.74%{opacity:0;transform:scale(.3)}44.74%,100%{opacity:1;transform:scale(1)}}
+@keyframes s59{0%,41.83%{opacity:0;transform:scale(.3)}43.83%,100%{opacity:1;transform:scale(1)}}
 .s59{animation:s59 30.0s ease-out infinite}
-@keyframes s60{0%,42.81%{opacity:0;transform:scale(.3)}44.81%,100%{opacity:1;transform:scale(1)}}
+@keyframes s60{0%,41.90%{opacity:0;transform:scale(.3)}43.90%,100%{opacity:1;transform:scale(1)}}
 .s60{animation:s60 30.0s ease-out infinite}
-@keyframes s61{0%,44.77%{opacity:0;transform:scale(.3)}46.77%,100%{opacity:1;transform:scale(1)}}
+@keyframes s61{0%,43.81%{opacity:0;transform:scale(.3)}45.81%,100%{opacity:1;transform:scale(1)}}
 .s61{animation:s61 30.0s ease-out infinite}
-@keyframes s62{0%,44.77%{opacity:0;transform:scale(.3)}46.77%,100%{opacity:1;transform:scale(1)}}
+@keyframes s62{0%,43.81%{opacity:0;transform:scale(.3)}45.81%,100%{opacity:1;transform:scale(1)}}
 .s62{animation:s62 30.0s ease-out infinite}
-@keyframes s63{0%,44.78%{opacity:0;transform:scale(.3)}46.78%,100%{opacity:1;transform:scale(1)}}
+@keyframes s63{0%,43.82%{opacity:0;transform:scale(.3)}45.82%,100%{opacity:1;transform:scale(1)}}
 .s63{animation:s63 30.0s ease-out infinite}
-@keyframes s64{0%,46.75%{opacity:0;transform:scale(.3)}48.75%,100%{opacity:1;transform:scale(1)}}
+@keyframes s64{0%,45.73%{opacity:0;transform:scale(.3)}47.73%,100%{opacity:1;transform:scale(1)}}
 .s64{animation:s64 30.0s ease-out infinite}
-@keyframes s65{0%,47.26%{opacity:0;transform:scale(.3)}49.26%,100%{opacity:1;transform:scale(1)}}
+@keyframes s65{0%,46.22%{opacity:0;transform:scale(.3)}48.22%,100%{opacity:1;transform:scale(1)}}
 .s65{animation:s65 30.0s ease-out infinite}
-@keyframes s66{0%,49.21%{opacity:0;transform:scale(.3)}51.21%,100%{opacity:1;transform:scale(1)}}
+@keyframes s66{0%,48.12%{opacity:0;transform:scale(.3)}50.12%,100%{opacity:1;transform:scale(1)}}
 .s66{animation:s66 30.0s ease-out infinite}
-@keyframes s67{0%,49.22%{opacity:0;transform:scale(.3)}51.22%,100%{opacity:1;transform:scale(1)}}
+@keyframes s67{0%,48.13%{opacity:0;transform:scale(.3)}50.13%,100%{opacity:1;transform:scale(1)}}
 .s67{animation:s67 30.0s ease-out infinite}
-@keyframes s68{0%,49.22%{opacity:0;transform:scale(.3)}51.22%,100%{opacity:1;transform:scale(1)}}
+@keyframes s68{0%,48.13%{opacity:0;transform:scale(.3)}50.13%,100%{opacity:1;transform:scale(1)}}
 .s68{animation:s68 30.0s ease-out infinite}
-@keyframes s69{0%,48.69%{opacity:0;transform:scale(.3)}50.69%,100%{opacity:1;transform:scale(1)}}
+@keyframes s69{0%,47.61%{opacity:0;transform:scale(.3)}49.61%,100%{opacity:1;transform:scale(1)}}
 .s69{animation:s69 30.0s ease-out infinite}
-@keyframes s70{0%,48.70%{opacity:0;transform:scale(.3)}50.70%,100%{opacity:1;transform:scale(1)}}
+@keyframes s70{0%,47.62%{opacity:0;transform:scale(.3)}49.62%,100%{opacity:1;transform:scale(1)}}
 .s70{animation:s70 30.0s ease-out infinite}
-@keyframes s71{0%,48.70%{opacity:0;transform:scale(.3)}50.70%,100%{opacity:1;transform:scale(1)}}
+@keyframes s71{0%,47.62%{opacity:0;transform:scale(.3)}49.62%,100%{opacity:1;transform:scale(1)}}
 .s71{animation:s71 30.0s ease-out infinite}
-@keyframes s72{0%,50.66%{opacity:0;transform:scale(.3)}52.66%,100%{opacity:1;transform:scale(1)}}
+@keyframes s72{0%,49.52%{opacity:0;transform:scale(.3)}51.52%,100%{opacity:1;transform:scale(1)}}
 .s72{animation:s72 30.0s ease-out infinite}
-@keyframes s73{0%,50.66%{opacity:0;transform:scale(.3)}52.66%,100%{opacity:1;transform:scale(1)}}
+@keyframes s73{0%,49.53%{opacity:0;transform:scale(.3)}51.53%,100%{opacity:1;transform:scale(1)}}
 .s73{animation:s73 30.0s ease-out infinite}
-@keyframes s74{0%,50.68%{opacity:0;transform:scale(.3)}52.68%,100%{opacity:1;transform:scale(1)}}
+@keyframes s74{0%,49.54%{opacity:0;transform:scale(.3)}51.54%,100%{opacity:1;transform:scale(1)}}
 .s74{animation:s74 30.0s ease-out infinite}
-@keyframes s75{0%,50.68%{opacity:0;transform:scale(.3)}52.68%,100%{opacity:1;transform:scale(1)}}
+@keyframes s75{0%,49.55%{opacity:0;transform:scale(.3)}51.55%,100%{opacity:1;transform:scale(1)}}
 .s75{animation:s75 30.0s ease-out infinite}
-@keyframes s76{0%,53.12%{opacity:0;transform:scale(.3)}55.12%,100%{opacity:1;transform:scale(1)}}
+@keyframes s76{0%,51.91%{opacity:0;transform:scale(.3)}53.91%,100%{opacity:1;transform:scale(1)}}
 .s76{animation:s76 30.0s ease-out infinite}
-@keyframes s77{0%,53.20%{opacity:0;transform:scale(.3)}55.20%,100%{opacity:1;transform:scale(1)}}
+@keyframes s77{0%,51.99%{opacity:0;transform:scale(.3)}53.99%,100%{opacity:1;transform:scale(1)}}
 .s77{animation:s77 30.0s ease-out infinite}
-@keyframes s78{0%,53.21%{opacity:0;transform:scale(.3)}55.21%,100%{opacity:1;transform:scale(1)}}
+@keyframes s78{0%,52.00%{opacity:0;transform:scale(.3)}54.00%,100%{opacity:1;transform:scale(1)}}
 .s78{animation:s78 30.0s ease-out infinite}
-@keyframes s79{0%,53.21%{opacity:0;transform:scale(.3)}55.21%,100%{opacity:1;transform:scale(1)}}
+@keyframes s79{0%,52.00%{opacity:0;transform:scale(.3)}54.00%,100%{opacity:1;transform:scale(1)}}
 .s79{animation:s79 30.0s ease-out infinite}
-@keyframes s80{0%,54.65%{opacity:0;transform:scale(.3)}56.65%,100%{opacity:1;transform:scale(1)}}
+@keyframes s80{0%,53.41%{opacity:0;transform:scale(.3)}55.41%,100%{opacity:1;transform:scale(1)}}
 .s80{animation:s80 30.0s ease-out infinite}
-@keyframes s81{0%,56.63%{opacity:0;transform:scale(.3)}58.63%,100%{opacity:1;transform:scale(1)}}
+@keyframes s81{0%,55.33%{opacity:0;transform:scale(.3)}57.33%,100%{opacity:1;transform:scale(1)}}
 .s81{animation:s81 30.0s ease-out infinite}
-@keyframes s82{0%,56.63%{opacity:0;transform:scale(.3)}58.63%,100%{opacity:1;transform:scale(1)}}
+@keyframes s82{0%,55.33%{opacity:0;transform:scale(.3)}57.33%,100%{opacity:1;transform:scale(1)}}
 .s82{animation:s82 30.0s ease-out infinite}
-@keyframes s83{0%,59.07%{opacity:0;transform:scale(.3)}61.07%,100%{opacity:1;transform:scale(1)}}
+@keyframes s83{0%,57.70%{opacity:0;transform:scale(.3)}59.70%,100%{opacity:1;transform:scale(1)}}
 .s83{animation:s83 30.0s ease-out infinite}
-@keyframes s84{0%,59.08%{opacity:0;transform:scale(.3)}61.08%,100%{opacity:1;transform:scale(1)}}
+@keyframes s84{0%,57.70%{opacity:0;transform:scale(.3)}59.70%,100%{opacity:1;transform:scale(1)}}
 .s84{animation:s84 30.0s ease-out infinite}
-@keyframes s85{0%,59.08%{opacity:0;transform:scale(.3)}61.08%,100%{opacity:1;transform:scale(1)}}
+@keyframes s85{0%,57.71%{opacity:0;transform:scale(.3)}59.71%,100%{opacity:1;transform:scale(1)}}
 .s85{animation:s85 30.0s ease-out infinite}
-@keyframes s86{0%,59.08%{opacity:0;transform:scale(.3)}61.08%,100%{opacity:1;transform:scale(1)}}
+@keyframes s86{0%,57.71%{opacity:0;transform:scale(.3)}59.71%,100%{opacity:1;transform:scale(1)}}
 .s86{animation:s86 30.0s ease-out infinite}
-@keyframes s87{0%,59.09%{opacity:0;transform:scale(.3)}61.09%,100%{opacity:1;transform:scale(1)}}
+@keyframes s87{0%,57.71%{opacity:0;transform:scale(.3)}59.71%,100%{opacity:1;transform:scale(1)}}
 .s87{animation:s87 30.0s ease-out infinite}
-@keyframes s88{0%,59.09%{opacity:0;transform:scale(.3)}61.09%,100%{opacity:1;transform:scale(1)}}
+@keyframes s88{0%,57.72%{opacity:0;transform:scale(.3)}59.72%,100%{opacity:1;transform:scale(1)}}
 .s88{animation:s88 30.0s ease-out infinite}
-@keyframes s89{0%,59.10%{opacity:0;transform:scale(.3)}61.10%,100%{opacity:1;transform:scale(1)}}
+@keyframes s89{0%,57.72%{opacity:0;transform:scale(.3)}59.72%,100%{opacity:1;transform:scale(1)}}
 .s89{animation:s89 30.0s ease-out infinite}
-@keyframes s90{0%,61.05%{opacity:0;transform:scale(.3)}63.05%,100%{opacity:1;transform:scale(1)}}
+@keyframes s90{0%,59.62%{opacity:0;transform:scale(.3)}61.62%,100%{opacity:1;transform:scale(1)}}
 .s90{animation:s90 30.0s ease-out infinite}
-@keyframes s91{0%,61.06%{opacity:0;transform:scale(.3)}63.06%,100%{opacity:1;transform:scale(1)}}
+@keyframes s91{0%,59.63%{opacity:0;transform:scale(.3)}61.63%,100%{opacity:1;transform:scale(1)}}
 .s91{animation:s91 30.0s ease-out infinite}
-@keyframes s92{0%,61.06%{opacity:0;transform:scale(.3)}63.06%,100%{opacity:1;transform:scale(1)}}
+@keyframes s92{0%,59.63%{opacity:0;transform:scale(.3)}61.63%,100%{opacity:1;transform:scale(1)}}
 .s92{animation:s92 30.0s ease-out infinite}
-@keyframes s93{0%,60.53%{opacity:0;transform:scale(.3)}62.53%,100%{opacity:1;transform:scale(1)}}
+@keyframes s93{0%,59.11%{opacity:0;transform:scale(.3)}61.11%,100%{opacity:1;transform:scale(1)}}
 .s93{animation:s93 30.0s ease-out infinite}
-@keyframes s94{0%,60.87%{opacity:0;transform:scale(.3)}62.87%,100%{opacity:1;transform:scale(1)}}
+@keyframes s94{0%,59.44%{opacity:0;transform:scale(.3)}61.44%,100%{opacity:1;transform:scale(1)}}
 .s94{animation:s94 30.0s ease-out infinite}
-@keyframes s95{0%,60.87%{opacity:0;transform:scale(.3)}62.87%,100%{opacity:1;transform:scale(1)}}
+@keyframes s95{0%,59.45%{opacity:0;transform:scale(.3)}61.45%,100%{opacity:1;transform:scale(1)}}
 .s95{animation:s95 30.0s ease-out infinite}
-@keyframes s96{0%,60.88%{opacity:0;transform:scale(.3)}62.88%,100%{opacity:1;transform:scale(1)}}
+@keyframes s96{0%,59.45%{opacity:0;transform:scale(.3)}61.45%,100%{opacity:1;transform:scale(1)}}
 .s96{animation:s96 30.0s ease-out infinite}
-@keyframes s97{0%,62.83%{opacity:0;transform:scale(.3)}64.83%,100%{opacity:1;transform:scale(1)}}
+@keyframes s97{0%,61.35%{opacity:0;transform:scale(.3)}63.35%,100%{opacity:1;transform:scale(1)}}
 .s97{animation:s97 30.0s ease-out infinite}
-@keyframes s98{0%,62.84%{opacity:0;transform:scale(.3)}64.84%,100%{opacity:1;transform:scale(1)}}
+@keyframes s98{0%,61.36%{opacity:0;transform:scale(.3)}63.36%,100%{opacity:1;transform:scale(1)}}
 .s98{animation:s98 30.0s ease-out infinite}
-@keyframes s99{0%,62.84%{opacity:0;transform:scale(.3)}64.84%,100%{opacity:1;transform:scale(1)}}
+@keyframes s99{0%,61.36%{opacity:0;transform:scale(.3)}63.36%,100%{opacity:1;transform:scale(1)}}
 .s99{animation:s99 30.0s ease-out infinite}
-@keyframes s100{0%,62.85%{opacity:0;transform:scale(.3)}64.85%,100%{opacity:1;transform:scale(1)}}
+@keyframes s100{0%,61.36%{opacity:0;transform:scale(.3)}63.36%,100%{opacity:1;transform:scale(1)}}
 .s100{animation:s100 30.0s ease-out infinite}
-@keyframes s101{0%,62.85%{opacity:0;transform:scale(.3)}64.85%,100%{opacity:1;transform:scale(1)}}
+@keyframes s101{0%,61.37%{opacity:0;transform:scale(.3)}63.37%,100%{opacity:1;transform:scale(1)}}
 .s101{animation:s101 30.0s ease-out infinite}
-@keyframes s102{0%,62.85%{opacity:0;transform:scale(.3)}64.85%,100%{opacity:1;transform:scale(1)}}
+@keyframes s102{0%,61.37%{opacity:0;transform:scale(.3)}63.37%,100%{opacity:1;transform:scale(1)}}
 .s102{animation:s102 30.0s ease-out infinite}
-@keyframes s103{0%,62.32%{opacity:0;transform:scale(.3)}64.32%,100%{opacity:1;transform:scale(1)}}
+@keyframes s103{0%,60.85%{opacity:0;transform:scale(.3)}62.85%,100%{opacity:1;transform:scale(1)}}
 .s103{animation:s103 30.0s ease-out infinite}
-@keyframes s104{0%,64.28%{opacity:0;transform:scale(.3)}66.28%,100%{opacity:1;transform:scale(1)}}
+@keyframes s104{0%,62.75%{opacity:0;transform:scale(.3)}64.75%,100%{opacity:1;transform:scale(1)}}
 .s104{animation:s104 30.0s ease-out infinite}
-@keyframes s105{0%,64.28%{opacity:0;transform:scale(.3)}66.28%,100%{opacity:1;transform:scale(1)}}
+@keyframes s105{0%,62.76%{opacity:0;transform:scale(.3)}64.76%,100%{opacity:1;transform:scale(1)}}
 .s105{animation:s105 30.0s ease-out infinite}
-@keyframes s106{0%,64.28%{opacity:0;transform:scale(.3)}66.28%,100%{opacity:1;transform:scale(1)}}
+@keyframes s106{0%,62.76%{opacity:0;transform:scale(.3)}64.76%,100%{opacity:1;transform:scale(1)}}
 .s106{animation:s106 30.0s ease-out infinite}
-@keyframes s107{0%,64.29%{opacity:0;transform:scale(.3)}66.29%,100%{opacity:1;transform:scale(1)}}
+@keyframes s107{0%,62.77%{opacity:0;transform:scale(.3)}64.77%,100%{opacity:1;transform:scale(1)}}
 .s107{animation:s107 30.0s ease-out infinite}
-@keyframes s108{0%,64.29%{opacity:0;transform:scale(.3)}66.29%,100%{opacity:1;transform:scale(1)}}
+@keyframes s108{0%,62.77%{opacity:0;transform:scale(.3)}64.77%,100%{opacity:1;transform:scale(1)}}
 .s108{animation:s108 30.0s ease-out infinite}
-@keyframes s109{0%,64.30%{opacity:0;transform:scale(.3)}66.30%,100%{opacity:1;transform:scale(1)}}
+@keyframes s109{0%,62.77%{opacity:0;transform:scale(.3)}64.77%,100%{opacity:1;transform:scale(1)}}
 .s109{animation:s109 30.0s ease-out infinite}
-@keyframes s110{0%,64.30%{opacity:0;transform:scale(.3)}66.30%,100%{opacity:1;transform:scale(1)}}
+@keyframes s110{0%,62.78%{opacity:0;transform:scale(.3)}64.78%,100%{opacity:1;transform:scale(1)}}
 .s110{animation:s110 30.0s ease-out infinite}
-@keyframes s111{0%,66.26%{opacity:0;transform:scale(.3)}68.26%,100%{opacity:1;transform:scale(1)}}
+@keyframes s111{0%,64.68%{opacity:0;transform:scale(.3)}66.68%,100%{opacity:1;transform:scale(1)}}
 .s111{animation:s111 30.0s ease-out infinite}
-@keyframes s112{0%,66.75%{opacity:0;transform:scale(.3)}68.75%,100%{opacity:1;transform:scale(1)}}
+@keyframes s112{0%,65.15%{opacity:0;transform:scale(.3)}67.15%,100%{opacity:1;transform:scale(1)}}
 .s112{animation:s112 30.0s ease-out infinite}
-@keyframes s113{0%,66.75%{opacity:0;transform:scale(.3)}68.75%,100%{opacity:1;transform:scale(1)}}
+@keyframes s113{0%,65.16%{opacity:0;transform:scale(.3)}67.16%,100%{opacity:1;transform:scale(1)}}
 .s113{animation:s113 30.0s ease-out infinite}
-@keyframes s114{0%,66.75%{opacity:0;transform:scale(.3)}68.75%,100%{opacity:1;transform:scale(1)}}
+@keyframes s114{0%,65.16%{opacity:0;transform:scale(.3)}67.16%,100%{opacity:1;transform:scale(1)}}
 .s114{animation:s114 30.0s ease-out infinite}
-@keyframes s115{0%,66.76%{opacity:0;transform:scale(.3)}68.76%,100%{opacity:1;transform:scale(1)}}
+@keyframes s115{0%,65.17%{opacity:0;transform:scale(.3)}67.17%,100%{opacity:1;transform:scale(1)}}
 .s115{animation:s115 30.0s ease-out infinite}
-@keyframes s116{0%,66.76%{opacity:0;transform:scale(.3)}68.76%,100%{opacity:1;transform:scale(1)}}
+@keyframes s116{0%,65.17%{opacity:0;transform:scale(.3)}67.17%,100%{opacity:1;transform:scale(1)}}
 .s116{animation:s116 30.0s ease-out infinite}
-@keyframes s117{0%,68.72%{opacity:0;transform:scale(.3)}70.72%,100%{opacity:1;transform:scale(1)}}
+@keyframes s117{0%,67.07%{opacity:0;transform:scale(.3)}69.07%,100%{opacity:1;transform:scale(1)}}
 .s117{animation:s117 30.0s ease-out infinite}
-@keyframes s118{0%,68.72%{opacity:0;transform:scale(.3)}70.72%,100%{opacity:1;transform:scale(1)}}
+@keyframes s118{0%,67.07%{opacity:0;transform:scale(.3)}69.07%,100%{opacity:1;transform:scale(1)}}
 .s118{animation:s118 30.0s ease-out infinite}
-@keyframes s119{0%,68.73%{opacity:0;transform:scale(.3)}70.73%,100%{opacity:1;transform:scale(1)}}
+@keyframes s119{0%,67.08%{opacity:0;transform:scale(.3)}69.08%,100%{opacity:1;transform:scale(1)}}
 .s119{animation:s119 30.0s ease-out infinite}
-@keyframes s120{0%,68.73%{opacity:0;transform:scale(.3)}70.73%,100%{opacity:1;transform:scale(1)}}
+@keyframes s120{0%,67.08%{opacity:0;transform:scale(.3)}69.08%,100%{opacity:1;transform:scale(1)}}
 .s120{animation:s120 30.0s ease-out infinite}
-@keyframes s121{0%,68.73%{opacity:0;transform:scale(.3)}70.73%,100%{opacity:1;transform:scale(1)}}
+@keyframes s121{0%,67.09%{opacity:0;transform:scale(.3)}69.09%,100%{opacity:1;transform:scale(1)}}
 .s121{animation:s121 30.0s ease-out infinite}
-@keyframes s122{0%,68.20%{opacity:0;transform:scale(.3)}70.20%,100%{opacity:1;transform:scale(1)}}
+@keyframes s122{0%,66.57%{opacity:0;transform:scale(.3)}68.57%,100%{opacity:1;transform:scale(1)}}
 .s122{animation:s122 30.0s ease-out infinite}
-@keyframes s123{0%,68.21%{opacity:0;transform:scale(.3)}70.21%,100%{opacity:1;transform:scale(1)}}
+@keyframes s123{0%,66.57%{opacity:0;transform:scale(.3)}68.57%,100%{opacity:1;transform:scale(1)}}
 .s123{animation:s123 30.0s ease-out infinite}
-@keyframes s124{0%,70.23%{opacity:0;transform:scale(.3)}72.23%,100%{opacity:1;transform:scale(1)}}
+@keyframes s124{0%,68.54%{opacity:0;transform:scale(.3)}70.54%,100%{opacity:1;transform:scale(1)}}
 .s124{animation:s124 30.0s ease-out infinite}
-@keyframes s125{0%,70.24%{opacity:0;transform:scale(.3)}72.24%,100%{opacity:1;transform:scale(1)}}
+@keyframes s125{0%,68.55%{opacity:0;transform:scale(.3)}70.55%,100%{opacity:1;transform:scale(1)}}
 .s125{animation:s125 30.0s ease-out infinite}
-@keyframes s126{0%,70.25%{opacity:0;transform:scale(.3)}72.25%,100%{opacity:1;transform:scale(1)}}
+@keyframes s126{0%,68.55%{opacity:0;transform:scale(.3)}70.55%,100%{opacity:1;transform:scale(1)}}
 .s126{animation:s126 30.0s ease-out infinite}
-@keyframes s127{0%,70.25%{opacity:0;transform:scale(.3)}72.25%,100%{opacity:1;transform:scale(1)}}
+@keyframes s127{0%,68.56%{opacity:0;transform:scale(.3)}70.56%,100%{opacity:1;transform:scale(1)}}
 .s127{animation:s127 30.0s ease-out infinite}
-@keyframes s128{0%,72.21%{opacity:0;transform:scale(.3)}74.21%,100%{opacity:1;transform:scale(1)}}
+@keyframes s128{0%,70.46%{opacity:0;transform:scale(.3)}72.46%,100%{opacity:1;transform:scale(1)}}
 .s128{animation:s128 30.0s ease-out infinite}
-@keyframes s129{0%,72.21%{opacity:0;transform:scale(.3)}74.21%,100%{opacity:1;transform:scale(1)}}
+@keyframes s129{0%,70.47%{opacity:0;transform:scale(.3)}72.47%,100%{opacity:1;transform:scale(1)}}
 .s129{animation:s129 30.0s ease-out infinite}
-@keyframes s130{0%,74.68%{opacity:0;transform:scale(.3)}76.68%,100%{opacity:1;transform:scale(1)}}
+@keyframes s130{0%,72.86%{opacity:0;transform:scale(.3)}74.86%,100%{opacity:1;transform:scale(1)}}
 .s130{animation:s130 30.0s ease-out infinite}
-@keyframes s131{0%,74.68%{opacity:0;transform:scale(.3)}76.68%,100%{opacity:1;transform:scale(1)}}
+@keyframes s131{0%,72.86%{opacity:0;transform:scale(.3)}74.86%,100%{opacity:1;transform:scale(1)}}
 .s131{animation:s131 30.0s ease-out infinite}
-@keyframes s132{0%,74.68%{opacity:0;transform:scale(.3)}76.68%,100%{opacity:1;transform:scale(1)}}
+@keyframes s132{0%,72.86%{opacity:0;transform:scale(.3)}74.86%,100%{opacity:1;transform:scale(1)}}
 .s132{animation:s132 30.0s ease-out infinite}
-@keyframes s133{0%,74.69%{opacity:0;transform:scale(.3)}76.69%,100%{opacity:1;transform:scale(1)}}
+@keyframes s133{0%,72.87%{opacity:0;transform:scale(.3)}74.87%,100%{opacity:1;transform:scale(1)}}
 .s133{animation:s133 30.0s ease-out infinite}
-@keyframes s134{0%,74.15%{opacity:0;transform:scale(.3)}76.15%,100%{opacity:1;transform:scale(1)}}
+@keyframes s134{0%,72.35%{opacity:0;transform:scale(.3)}74.35%,100%{opacity:1;transform:scale(1)}}
 .s134{animation:s134 30.0s ease-out infinite}
-@keyframes s135{0%,74.16%{opacity:0;transform:scale(.3)}76.16%,100%{opacity:1;transform:scale(1)}}
+@keyframes s135{0%,72.35%{opacity:0;transform:scale(.3)}74.35%,100%{opacity:1;transform:scale(1)}}
 .s135{animation:s135 30.0s ease-out infinite}
-@keyframes s136{0%,76.12%{opacity:0;transform:scale(.3)}78.12%,100%{opacity:1;transform:scale(1)}}
+@keyframes s136{0%,74.26%{opacity:0;transform:scale(.3)}76.26%,100%{opacity:1;transform:scale(1)}}
 .s136{animation:s136 30.0s ease-out infinite}
-@keyframes s137{0%,76.12%{opacity:0;transform:scale(.3)}78.12%,100%{opacity:1;transform:scale(1)}}
+@keyframes s137{0%,74.26%{opacity:0;transform:scale(.3)}76.26%,100%{opacity:1;transform:scale(1)}}
 .s137{animation:s137 30.0s ease-out infinite}
-@keyframes s138{0%,76.12%{opacity:0;transform:scale(.3)}78.12%,100%{opacity:1;transform:scale(1)}}
+@keyframes s138{0%,74.26%{opacity:0;transform:scale(.3)}76.26%,100%{opacity:1;transform:scale(1)}}
 .s138{animation:s138 30.0s ease-out infinite}
-@keyframes s139{0%,76.13%{opacity:0;transform:scale(.3)}78.13%,100%{opacity:1;transform:scale(1)}}
+@keyframes s139{0%,74.27%{opacity:0;transform:scale(.3)}76.27%,100%{opacity:1;transform:scale(1)}}
 .s139{animation:s139 30.0s ease-out infinite}
-@keyframes s140{0%,76.13%{opacity:0;transform:scale(.3)}78.13%,100%{opacity:1;transform:scale(1)}}
+@keyframes s140{0%,74.27%{opacity:0;transform:scale(.3)}76.27%,100%{opacity:1;transform:scale(1)}}
 .s140{animation:s140 30.0s ease-out infinite}
-@keyframes bn{0%,77.72%{opacity:0}81.72%,100%{opacity:1}}
+@keyframes s141{0%,74.28%{opacity:0;transform:scale(.3)}76.28%,100%{opacity:1;transform:scale(1)}}
+.s141{animation:s141 30.0s ease-out infinite}
+@keyframes bn{0%,75.86%{opacity:0}79.86%,100%{opacity:1}}
 .bn{animation:bn 30.0s linear infinite}
 @keyframes sweep{0%,4%{transform:translateX(0)}78%,100%{transform:translateX(1050.0px)}}
 .sw{animation:sweep 30.0s linear infinite}
@@ -591,14 +595,14 @@
 <path d="M88,343.7 H1182" stroke="#E7DCCA" stroke-width="0.9"/>
 <path d="M88,380.0 H1182" stroke="#E7DCCA" stroke-width="0.9"/>
 <path d="M118.0,120 V386" stroke="#E7DCCA" stroke-width="0.9" stroke-dasharray="2 5"/>
-<path d="M227.4,120 V386" stroke="#E7DCCA" stroke-width="0.9" stroke-dasharray="2 5"/>
-<path d="M419.9,120 V386" stroke="#E7DCCA" stroke-width="0.9" stroke-dasharray="2 5"/>
-<path d="M530.8,120 V386" stroke="#E7DCCA" stroke-width="0.9" stroke-dasharray="2 5"/>
-<path d="M641.6,120 V386" stroke="#E7DCCA" stroke-width="0.9" stroke-dasharray="2 5"/>
-<path d="M752.4,120 V386" stroke="#E7DCCA" stroke-width="0.9" stroke-dasharray="2 5"/>
-<path d="M863.2,120 V386" stroke="#E7DCCA" stroke-width="0.9" stroke-dasharray="2 5"/>
-<path d="M974.1,120 V386" stroke="#E7DCCA" stroke-width="0.9" stroke-dasharray="2 5"/>
-<path d="M1084.9,120 V386" stroke="#E7DCCA" stroke-width="0.9" stroke-dasharray="2 5"/>
+<path d="M225.8,120 V386" stroke="#E7DCCA" stroke-width="0.9" stroke-dasharray="2 5"/>
+<path d="M414.4,120 V386" stroke="#E7DCCA" stroke-width="0.9" stroke-dasharray="2 5"/>
+<path d="M522.1,120 V386" stroke="#E7DCCA" stroke-width="0.9" stroke-dasharray="2 5"/>
+<path d="M629.7,120 V386" stroke="#E7DCCA" stroke-width="0.9" stroke-dasharray="2 5"/>
+<path d="M737.4,120 V386" stroke="#E7DCCA" stroke-width="0.9" stroke-dasharray="2 5"/>
+<path d="M845.0,120 V386" stroke="#E7DCCA" stroke-width="0.9" stroke-dasharray="2 5"/>
+<path d="M952.7,120 V386" stroke="#E7DCCA" stroke-width="0.9" stroke-dasharray="2 5"/>
+<path d="M1060.3,120 V386" stroke="#E7DCCA" stroke-width="0.9" stroke-dasharray="2 5"/>
 <text x="82.0" y="147.1" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#A2988A" text-anchor="end" letter-spacing="0.8">SUN</text>
 <text x="82.0" y="183.4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#A2988A" text-anchor="end" letter-spacing="0.8">MON</text>
 <text x="82.0" y="219.7" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#A2988A" text-anchor="end" letter-spacing="0.8">TUE</text>
@@ -606,588 +610,592 @@
 <text x="82.0" y="292.3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#A2988A" text-anchor="end" letter-spacing="0.8">THU</text>
 <text x="82.0" y="328.6" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#A2988A" text-anchor="end" letter-spacing="0.8">FRI</text>
 <text x="82.0" y="364.9" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#A2988A" text-anchor="end" letter-spacing="0.8">SAT</text>
-<rect x="146.7" y="118" width="52.0" height="270" fill="#FBF7F0"/>
-<path d="M160.6,120.0 L167.6,133.0 L160.6,146.0 L167.6,159.0 L160.6,172.0 L167.6,185.0 L160.6,198.0 L167.6,211.0 L160.6,224.0 L167.6,237.0 L160.6,250.0 L167.6,263.0 L160.6,276.0 L167.6,289.0 L160.6,302.0 L167.6,315.0 L160.6,328.0 L167.6,341.0 L160.6,354.0 L167.6,367.0 L160.6,380.0 L167.6,386.0" fill="none" stroke="#BFB7A9" stroke-width="1.1"/>
-<path d="M177.8,120.0 L184.8,133.0 L177.8,146.0 L184.8,159.0 L177.8,172.0 L184.8,185.0 L177.8,198.0 L184.8,211.0 L177.8,224.0 L184.8,237.0 L177.8,250.0 L184.8,263.0 L177.8,276.0 L184.8,289.0 L177.8,302.0 L184.8,315.0 L177.8,328.0 L184.8,341.0 L177.8,354.0 L184.8,367.0 L177.8,380.0 L184.8,386.0" fill="none" stroke="#BFB7A9" stroke-width="1.1"/>
-<text x="172.7" y="414.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#968D80" text-anchor="middle" letter-spacing="0.8">34 WEEKS</text>
-<text x="172.7" y="426.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#968D80" text-anchor="middle" letter-spacing="0.8">NO WORK</text>
-<rect x="283.8" y="118" width="52.0" height="270" fill="#FBF7F0"/>
-<path d="M297.7,120.0 L304.7,133.0 L297.7,146.0 L304.7,159.0 L297.7,172.0 L304.7,185.0 L297.7,198.0 L304.7,211.0 L297.7,224.0 L304.7,237.0 L297.7,250.0 L304.7,263.0 L297.7,276.0 L304.7,289.0 L297.7,302.0 L304.7,315.0 L297.7,328.0 L304.7,341.0 L297.7,354.0 L304.7,367.0 L297.7,380.0 L304.7,386.0" fill="none" stroke="#BFB7A9" stroke-width="1.1"/>
-<path d="M315.0,120.0 L322.0,133.0 L315.0,146.0 L322.0,159.0 L315.0,172.0 L322.0,185.0 L315.0,198.0 L322.0,211.0 L315.0,224.0 L322.0,237.0 L315.0,250.0 L322.0,263.0 L315.0,276.0 L322.0,289.0 L315.0,302.0 L322.0,315.0 L315.0,328.0 L322.0,341.0 L315.0,354.0 L322.0,367.0 L315.0,380.0 L322.0,386.0" fill="none" stroke="#BFB7A9" stroke-width="1.1"/>
-<text x="309.8" y="414.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#968D80" text-anchor="middle" letter-spacing="0.8">7 WEEKS</text>
-<text x="309.8" y="426.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#968D80" text-anchor="middle" letter-spacing="0.8">NO WORK</text>
+<rect x="145.9" y="118" width="52.0" height="270" fill="#FBF7F0"/>
+<path d="M159.8,120.0 L166.8,133.0 L159.8,146.0 L166.8,159.0 L159.8,172.0 L166.8,185.0 L159.8,198.0 L166.8,211.0 L159.8,224.0 L166.8,237.0 L159.8,250.0 L166.8,263.0 L159.8,276.0 L166.8,289.0 L159.8,302.0 L166.8,315.0 L159.8,328.0 L166.8,341.0 L159.8,354.0 L166.8,367.0 L159.8,380.0 L166.8,386.0" fill="none" stroke="#BFB7A9" stroke-width="1.1"/>
+<path d="M177.1,120.0 L184.1,133.0 L177.1,146.0 L184.1,159.0 L177.1,172.0 L184.1,185.0 L177.1,198.0 L184.1,211.0 L177.1,224.0 L184.1,237.0 L177.1,250.0 L184.1,263.0 L177.1,276.0 L184.1,289.0 L177.1,302.0 L184.1,315.0 L177.1,328.0 L184.1,341.0 L177.1,354.0 L184.1,367.0 L177.1,380.0 L184.1,386.0" fill="none" stroke="#BFB7A9" stroke-width="1.1"/>
+<text x="171.9" y="414.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#968D80" text-anchor="middle" letter-spacing="0.8">34 WEEKS</text>
+<text x="171.9" y="426.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#968D80" text-anchor="middle" letter-spacing="0.8">NO WORK</text>
+<rect x="280.7" y="118" width="52.0" height="270" fill="#FBF7F0"/>
+<path d="M294.5,120.0 L301.5,133.0 L294.5,146.0 L301.5,159.0 L294.5,172.0 L301.5,185.0 L294.5,198.0 L301.5,211.0 L294.5,224.0 L301.5,237.0 L294.5,250.0 L301.5,263.0 L294.5,276.0 L301.5,289.0 L294.5,302.0 L301.5,315.0 L294.5,328.0 L301.5,341.0 L294.5,354.0 L301.5,367.0 L294.5,380.0 L301.5,386.0" fill="none" stroke="#BFB7A9" stroke-width="1.1"/>
+<path d="M311.8,120.0 L318.8,133.0 L311.8,146.0 L318.8,159.0 L311.8,172.0 L318.8,185.0 L311.8,198.0 L318.8,211.0 L311.8,224.0 L318.8,237.0 L311.8,250.0 L318.8,263.0 L311.8,276.0 L318.8,289.0 L311.8,302.0 L318.8,315.0 L311.8,328.0 L318.8,341.0 L311.8,354.0 L318.8,367.0 L311.8,380.0 L318.8,386.0" fill="none" stroke="#BFB7A9" stroke-width="1.1"/>
+<text x="306.7" y="414.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#968D80" text-anchor="middle" letter-spacing="0.8">7 WEEKS</text>
+<text x="306.7" y="426.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#968D80" text-anchor="middle" letter-spacing="0.8">NO WORK</text>
 <text x="138.0" y="196.9" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#7F776B" text-anchor="middle" letter-spacing="1.4" class="ml3">JUN 25</text>
-<text x="213.6" y="313.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#7F776B" text-anchor="middle" letter-spacing="1.4" class="ml5">FEB 26</text>
-<path class="cl7" pathLength="1" d="M235.0,149.0 L263.1,149.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl9" pathLength="1" d="M235.0,149.0 L235.0,185.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl11" pathLength="1" d="M235.0,185.3 L235.1,221.6" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl13" pathLength="1" d="M235.1,221.6 L270.1,257.9" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl15" pathLength="1" d="M270.1,257.9 L270.1,294.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl17" pathLength="1" d="M270.1,294.2 L270.2,330.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<text x="254.1" y="138.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#7F776B" text-anchor="middle" letter-spacing="1.4" class="ml19">MAR 26</text>
-<path class="cl21" pathLength="1" d="M347.8,322.7 L382.8,322.7" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl23" pathLength="1" d="M382.8,322.7 L403.2,322.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl25" pathLength="1" d="M403.2,322.8 L431.3,322.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl27" pathLength="1" d="M382.8,322.7 L382.8,359.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl29" pathLength="1" d="M382.8,359.0 L403.3,359.1" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl31" pathLength="1" d="M403.2,322.8 L403.1,250.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl33" pathLength="1" d="M403.1,250.2 L431.2,250.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl35" pathLength="1" d="M431.2,250.2 L431.2,213.9" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl37" pathLength="1" d="M431.2,213.9 L410.7,213.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl39" pathLength="1" d="M410.7,213.8 L382.6,213.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl41" pathLength="1" d="M410.7,213.8 L410.6,177.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl43" pathLength="1" d="M410.6,177.5 L431.1,177.6" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl45" pathLength="1" d="M431.1,177.6 L431.1,141.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl47" pathLength="1" d="M431.1,141.3 L410.6,141.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl49" pathLength="1" d="M410.6,141.3 L382.5,141.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<text x="404.7" y="130.3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#7F776B" text-anchor="middle" letter-spacing="1.4" class="ml51">MAY 26</text>
-<path class="cl53" pathLength="1" d="M487.6,256.1 L487.7,292.4" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl55" pathLength="1" d="M487.7,292.4 L515.8,292.4" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl57" pathLength="1" d="M487.7,292.4 L487.7,328.7" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl59" pathLength="1" d="M487.7,328.7 L515.8,328.7" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl61" pathLength="1" d="M515.8,328.7 L550.7,328.7" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl63" pathLength="1" d="M515.8,328.7 L522.7,365.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl65" pathLength="1" d="M487.6,256.1 L515.6,219.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl67" pathLength="1" d="M515.8,292.4 L550.6,256.1" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl69" pathLength="1" d="M515.6,219.8 L578.6,183.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl71" pathLength="1" d="M578.6,183.5 L578.6,147.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl73" pathLength="1" d="M578.6,147.3 L550.5,147.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<text x="528.5" y="136.3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#7F776B" text-anchor="middle" letter-spacing="1.4" class="ml75">JUN 26</text>
-<path class="cl77" pathLength="1" d="M572.1,262.0 L600.3,298.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl79" pathLength="1" d="M600.3,298.3 L620.8,334.7" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl81" pathLength="1" d="M620.8,334.7 L655.8,334.7" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl83" pathLength="1" d="M620.8,334.7 L620.9,371.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl85" pathLength="1" d="M620.9,371.0 L607.2,370.9" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl87" pathLength="1" d="M620.9,371.0 L655.8,371.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl89" pathLength="1" d="M655.8,334.7 L655.7,298.4" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl91" pathLength="1" d="M655.7,298.4 L676.2,298.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl93" pathLength="1" d="M655.7,298.4 L655.6,262.1" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl95" pathLength="1" d="M655.6,262.1 L683.7,262.1" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl97" pathLength="1" d="M655.6,262.1 L655.6,225.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl99" pathLength="1" d="M655.6,225.8 L683.7,225.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl101" pathLength="1" d="M655.6,225.8 L620.6,225.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl103" pathLength="1" d="M620.6,225.8 L620.6,189.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl105" pathLength="1" d="M620.6,189.5 L600.1,189.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl107" pathLength="1" d="M620.6,189.5 L655.5,189.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl109" pathLength="1" d="M655.5,189.5 L683.6,189.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl111" pathLength="1" d="M600.1,189.5 L600.1,153.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl113" pathLength="1" d="M600.1,153.2 L620.5,153.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl115" pathLength="1" d="M620.5,153.2 L648.6,153.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl117" pathLength="1" d="M648.6,153.2 L683.6,153.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl119" pathLength="1" d="M600.3,298.3 L572.2,334.6" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<text x="636.9" y="142.2" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#7F776B" text-anchor="middle" letter-spacing="1.4" class="ml121">JUL 26</text>
-<path class="cl123" pathLength="1" d="M677.2,357.2 L740.3,357.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl125" pathLength="1" d="M740.3,357.2 L760.8,357.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl127" pathLength="1" d="M760.8,357.3 L788.9,357.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl129" pathLength="1" d="M760.8,357.3 L760.7,321.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl131" pathLength="1" d="M760.7,321.0 L788.8,321.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl133" pathLength="1" d="M760.7,321.0 L760.6,284.7" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl135" pathLength="1" d="M760.6,284.7 L768.2,248.4" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl137" pathLength="1" d="M768.2,248.4 L705.2,248.4" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl139" pathLength="1" d="M705.2,248.4 L705.1,175.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl141" pathLength="1" d="M705.1,175.8 L705.0,139.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl143" pathLength="1" d="M705.0,139.5 L733.1,139.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl145" pathLength="1" d="M733.1,139.5 L768.0,139.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl147" pathLength="1" d="M768.0,139.5 L788.5,139.6" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl149" pathLength="1" d="M788.5,139.6 L823.5,139.6" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl151" pathLength="1" d="M768.0,139.5 L768.1,175.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl153" pathLength="1" d="M768.1,175.8 L788.6,175.9" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<text x="754.7" y="128.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#7F776B" text-anchor="middle" letter-spacing="1.4" class="ml155">AUG 26</text>
-<path class="cl157" pathLength="1" d="M824.6,254.3 L824.7,326.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl159" pathLength="1" d="M824.7,326.8 L824.8,363.1" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl161" pathLength="1" d="M824.8,363.1 L845.2,363.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl163" pathLength="1" d="M845.2,363.2 L873.3,363.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl165" pathLength="1" d="M873.3,363.2 L908.3,363.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl167" pathLength="1" d="M873.3,363.2 L873.3,326.9" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl169" pathLength="1" d="M873.3,326.9 L908.2,326.9" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl171" pathLength="1" d="M908.2,326.9 L908.2,290.6" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl173" pathLength="1" d="M908.2,290.6 L908.1,254.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl175" pathLength="1" d="M908.1,254.3 L928.6,254.4" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl177" pathLength="1" d="M908.1,254.3 L908.0,218.1" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl179" pathLength="1" d="M908.0,218.1 L936.1,218.1" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl181" pathLength="1" d="M908.0,218.1 L908.0,181.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl183" pathLength="1" d="M908.0,181.8 L936.1,181.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl185" pathLength="1" d="M908.0,181.8 L907.9,145.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl187" pathLength="1" d="M907.9,145.5 L936.0,145.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<text x="891.7" y="134.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#7F776B" text-anchor="middle" letter-spacing="1.4" class="ml189">SEP 26</text>
-<path class="cl191" pathLength="1" d="M933.4,290.2 L961.5,290.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl193" pathLength="1" d="M961.5,290.2 L982.0,290.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl195" pathLength="1" d="M982.0,290.3 L1016.9,290.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl197" pathLength="1" d="M1016.9,290.3 L1045.0,290.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl199" pathLength="1" d="M982.0,290.3 L982.1,326.6" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl201" pathLength="1" d="M982.1,326.6 L961.6,326.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl203" pathLength="1" d="M961.6,326.5 L933.5,326.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl205" pathLength="1" d="M982.1,326.6 L1017.0,326.6" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl207" pathLength="1" d="M1017.0,326.6 L1037.5,326.7" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl209" pathLength="1" d="M1037.5,326.7 L1037.5,363.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl211" pathLength="1" d="M1037.5,363.0 L1017.1,362.9" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl213" pathLength="1" d="M1017.1,362.9 L982.1,362.9" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl215" pathLength="1" d="M982.1,362.9 L954.0,362.9" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl217" pathLength="1" d="M954.0,362.9 L933.5,362.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl219" pathLength="1" d="M961.5,290.2 L961.5,254.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl221" pathLength="1" d="M961.5,254.0 L982.0,254.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl223" pathLength="1" d="M982.0,254.0 L1016.9,254.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl225" pathLength="1" d="M1016.9,254.0 L1045.0,254.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl227" pathLength="1" d="M961.5,254.0 L961.4,217.7" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl229" pathLength="1" d="M961.4,217.7 L981.9,217.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl231" pathLength="1" d="M981.9,217.8 L1016.8,217.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl233" pathLength="1" d="M1016.8,217.8 L1044.9,217.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl235" pathLength="1" d="M961.4,217.7 L961.4,181.4" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl237" pathLength="1" d="M961.4,181.4 L981.8,181.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl239" pathLength="1" d="M981.8,181.5 L981.8,145.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl241" pathLength="1" d="M981.8,145.2 L961.3,145.1" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl243" pathLength="1" d="M981.8,145.2 L1009.9,145.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl245" pathLength="1" d="M1009.9,145.2 L1044.8,145.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl247" pathLength="1" d="M1044.8,145.2 L1044.9,181.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<text x="993.0" y="134.1" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#7F776B" text-anchor="middle" letter-spacing="1.4" class="ml249">OCT 26</text>
-<path class="cl251" pathLength="1" d="M1066.3,187.4 L1094.4,187.4" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl253" pathLength="1" d="M1094.4,187.4 L1129.4,187.4" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl255" pathLength="1" d="M1129.4,187.4 L1149.8,187.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl257" pathLength="1" d="M1066.3,187.4 L1066.4,223.7" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl259" pathLength="1" d="M1094.4,187.4 L1094.4,151.1" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl261" pathLength="1" d="M1129.4,187.4 L1129.4,223.7" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl263" pathLength="1" d="M1129.4,223.7 L1149.9,223.7" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl265" pathLength="1" d="M1149.9,223.7 L1149.9,260.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl267" pathLength="1" d="M1149.9,260.0 L1129.5,260.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl269" pathLength="1" d="M1129.5,260.0 L1129.5,296.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl271" pathLength="1" d="M1129.5,296.2 L1150.0,296.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl273" pathLength="1" d="M1149.8,187.5 L1149.8,151.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl275" pathLength="1" d="M1129.5,296.2 L1121.9,332.6" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl277" pathLength="1" d="M1121.9,332.6 L1122.0,368.9" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl279" pathLength="1" d="M1122.0,368.9 L1066.6,368.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl281" pathLength="1" d="M1129.5,296.2 L1066.5,296.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<text x="1115.6" y="140.1" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#7F776B" text-anchor="middle" letter-spacing="1.4" class="ml283">NOV 26</text>
+<text x="212.5" y="313.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#7F776B" text-anchor="middle" letter-spacing="1.4" class="ml5">FEB 26</text>
+<path class="cl7" pathLength="1" d="M233.2,149.0 L260.5,149.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl9" pathLength="1" d="M233.2,149.0 L233.2,185.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl11" pathLength="1" d="M233.2,185.3 L233.3,221.6" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl13" pathLength="1" d="M233.3,221.6 L267.3,257.9" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl15" pathLength="1" d="M267.3,257.9 L267.3,294.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl17" pathLength="1" d="M267.3,294.2 L267.4,330.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<text x="251.7" y="138.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#7F776B" text-anchor="middle" letter-spacing="1.4" class="ml19">MAR 26</text>
+<path class="cl21" pathLength="1" d="M344.3,322.7 L378.3,322.7" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl23" pathLength="1" d="M378.3,322.7 L398.2,322.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl25" pathLength="1" d="M398.2,322.8 L425.5,322.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl27" pathLength="1" d="M378.3,322.7 L378.3,359.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl29" pathLength="1" d="M378.3,359.0 L398.2,359.1" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl31" pathLength="1" d="M398.2,322.8 L398.1,250.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl33" pathLength="1" d="M398.1,250.2 L425.4,250.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl35" pathLength="1" d="M425.4,250.2 L425.3,213.9" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl37" pathLength="1" d="M425.3,213.9 L405.4,213.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl39" pathLength="1" d="M405.4,213.8 L378.1,213.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl41" pathLength="1" d="M405.4,213.8 L405.4,177.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl43" pathLength="1" d="M405.4,177.5 L425.3,177.6" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl45" pathLength="1" d="M425.3,177.6 L425.2,141.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl47" pathLength="1" d="M425.2,141.3 L405.3,141.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl49" pathLength="1" d="M405.3,141.3 L378.0,141.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<text x="399.6" y="130.3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#7F776B" text-anchor="middle" letter-spacing="1.4" class="ml51">MAY 26</text>
+<path class="cl53" pathLength="1" d="M480.1,256.1 L480.2,292.4" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl55" pathLength="1" d="M480.2,292.4 L507.5,292.4" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl57" pathLength="1" d="M480.2,292.4 L480.2,328.7" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl59" pathLength="1" d="M480.2,328.7 L507.5,328.7" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl61" pathLength="1" d="M507.5,328.7 L541.5,328.7" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl63" pathLength="1" d="M507.5,328.7 L514.2,365.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl65" pathLength="1" d="M480.1,256.1 L507.4,219.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl67" pathLength="1" d="M507.5,292.4 L541.4,256.1" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl69" pathLength="1" d="M507.4,219.8 L568.5,183.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl71" pathLength="1" d="M568.5,183.5 L568.5,147.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl73" pathLength="1" d="M568.5,147.3 L541.2,147.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<text x="519.8" y="136.3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#7F776B" text-anchor="middle" letter-spacing="1.4" class="ml75">JUN 26</text>
+<path class="cl77" pathLength="1" d="M562.2,262.0 L589.6,298.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl79" pathLength="1" d="M589.6,298.3 L609.5,334.7" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl81" pathLength="1" d="M609.5,334.7 L643.5,334.7" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl83" pathLength="1" d="M609.5,334.7 L609.6,371.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl85" pathLength="1" d="M609.6,371.0 L596.3,370.9" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl87" pathLength="1" d="M609.6,371.0 L643.5,371.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl89" pathLength="1" d="M643.5,334.7 L643.4,298.4" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl91" pathLength="1" d="M643.4,298.4 L663.3,298.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl93" pathLength="1" d="M643.4,298.4 L643.4,262.1" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl95" pathLength="1" d="M643.4,262.1 L670.7,262.1" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl97" pathLength="1" d="M643.4,262.1 L643.3,225.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl99" pathLength="1" d="M643.3,225.8 L670.6,225.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl101" pathLength="1" d="M643.3,225.8 L609.4,225.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl103" pathLength="1" d="M609.4,225.8 L609.3,189.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl105" pathLength="1" d="M609.3,189.5 L589.4,189.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl107" pathLength="1" d="M609.3,189.5 L643.3,189.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl109" pathLength="1" d="M643.3,189.5 L670.6,189.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl111" pathLength="1" d="M589.4,189.5 L589.4,153.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl113" pathLength="1" d="M589.4,153.2 L609.3,153.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl115" pathLength="1" d="M609.3,153.2 L636.6,153.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl117" pathLength="1" d="M636.6,153.2 L670.5,153.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl119" pathLength="1" d="M589.6,298.3 L562.3,334.6" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<text x="625.2" y="142.2" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#7F776B" text-anchor="middle" letter-spacing="1.4" class="ml121">JUL 26</text>
+<path class="cl123" pathLength="1" d="M664.4,357.2 L725.6,357.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl125" pathLength="1" d="M725.6,357.2 L745.5,357.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl127" pathLength="1" d="M745.5,357.3 L772.8,357.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl129" pathLength="1" d="M745.5,357.3 L745.4,321.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl131" pathLength="1" d="M745.4,321.0 L772.7,321.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl133" pathLength="1" d="M745.4,321.0 L745.4,284.7" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl135" pathLength="1" d="M745.4,284.7 L752.7,248.4" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl137" pathLength="1" d="M752.7,248.4 L691.5,248.4" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl139" pathLength="1" d="M691.5,248.4 L691.4,175.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl141" pathLength="1" d="M691.4,175.8 L691.3,139.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl143" pathLength="1" d="M691.3,139.5 L718.6,139.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl145" pathLength="1" d="M718.6,139.5 L752.6,139.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl147" pathLength="1" d="M752.6,139.5 L772.4,139.6" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl149" pathLength="1" d="M772.4,139.6 L806.4,139.6" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl151" pathLength="1" d="M752.6,139.5 L752.6,175.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl153" pathLength="1" d="M752.6,175.8 L772.5,175.9" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<text x="739.6" y="128.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#7F776B" text-anchor="middle" letter-spacing="1.4" class="ml155">AUG 26</text>
+<path class="cl157" pathLength="1" d="M807.5,254.3 L807.6,326.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl159" pathLength="1" d="M807.6,326.8 L807.6,363.1" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl161" pathLength="1" d="M807.6,363.1 L827.5,363.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl163" pathLength="1" d="M827.5,363.2 L854.8,363.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl165" pathLength="1" d="M854.8,363.2 L888.8,363.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl167" pathLength="1" d="M854.8,363.2 L854.8,326.9" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl169" pathLength="1" d="M854.8,326.9 L888.7,326.9" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl171" pathLength="1" d="M888.7,326.9 L888.7,290.6" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl173" pathLength="1" d="M888.7,290.6 L888.6,254.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl175" pathLength="1" d="M888.6,254.3 L908.5,254.4" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl177" pathLength="1" d="M888.6,254.3 L888.6,218.1" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl179" pathLength="1" d="M888.6,218.1 L915.9,218.1" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl181" pathLength="1" d="M888.6,218.1 L888.5,181.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl183" pathLength="1" d="M888.5,181.8 L915.8,181.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl185" pathLength="1" d="M888.5,181.8 L888.4,145.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl187" pathLength="1" d="M888.4,145.5 L915.7,145.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<text x="872.7" y="134.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#7F776B" text-anchor="middle" letter-spacing="1.4" class="ml189">SEP 26</text>
+<path class="cl191" pathLength="1" d="M913.2,290.2 L940.5,290.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl193" pathLength="1" d="M940.5,290.2 L960.4,290.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl195" pathLength="1" d="M960.4,290.3 L994.3,290.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl197" pathLength="1" d="M994.3,290.3 L1021.6,290.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl199" pathLength="1" d="M960.4,290.3 L960.5,326.6" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl201" pathLength="1" d="M960.5,326.6 L940.6,326.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl203" pathLength="1" d="M940.6,326.5 L913.3,326.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl205" pathLength="1" d="M960.5,326.6 L994.4,326.6" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl207" pathLength="1" d="M994.4,326.6 L1014.3,326.7" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl209" pathLength="1" d="M1014.3,326.7 L1014.3,363.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl211" pathLength="1" d="M1014.3,363.0 L994.5,362.9" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl213" pathLength="1" d="M994.5,362.9 L960.5,362.9" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl215" pathLength="1" d="M960.5,362.9 L933.2,362.9" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl217" pathLength="1" d="M933.2,362.9 L913.3,362.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl219" pathLength="1" d="M940.5,290.2 L940.5,254.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl221" pathLength="1" d="M940.5,254.0 L960.4,254.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl223" pathLength="1" d="M960.4,254.0 L994.3,254.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl225" pathLength="1" d="M994.3,254.0 L1021.6,254.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl227" pathLength="1" d="M940.5,254.0 L940.4,217.7" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl229" pathLength="1" d="M940.4,217.7 L960.3,217.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl231" pathLength="1" d="M960.3,217.8 L994.2,217.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl233" pathLength="1" d="M994.2,217.8 L1021.5,217.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl235" pathLength="1" d="M940.4,217.7 L940.4,181.4" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl237" pathLength="1" d="M940.4,181.4 L960.2,181.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl239" pathLength="1" d="M960.2,181.5 L960.2,145.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl241" pathLength="1" d="M960.2,145.2 L940.3,145.1" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl243" pathLength="1" d="M960.2,145.2 L987.5,145.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl245" pathLength="1" d="M987.5,145.2 L1021.4,145.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl247" pathLength="1" d="M1021.4,145.2 L1021.5,181.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<text x="971.1" y="134.1" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#7F776B" text-anchor="middle" letter-spacing="1.4" class="ml249">OCT 26</text>
+<path class="cl251" pathLength="1" d="M1042.3,187.4 L1069.6,187.4" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl253" pathLength="1" d="M1069.6,187.4 L1103.5,187.4" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl255" pathLength="1" d="M1103.5,187.4 L1123.4,187.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl257" pathLength="1" d="M1042.3,187.4 L1042.4,223.7" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl259" pathLength="1" d="M1069.6,187.4 L1069.5,151.1" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl261" pathLength="1" d="M1103.5,187.4 L1103.6,223.7" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl263" pathLength="1" d="M1103.6,223.7 L1123.5,223.7" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl265" pathLength="1" d="M1123.5,223.7 L1123.5,260.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl267" pathLength="1" d="M1123.5,260.0 L1103.7,260.0" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl269" pathLength="1" d="M1103.7,260.0 L1103.7,296.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl271" pathLength="1" d="M1103.7,296.2 L1123.6,296.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl273" pathLength="1" d="M1123.4,187.5 L1123.4,151.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl275" pathLength="1" d="M1103.7,296.2 L1096.4,332.6" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl277" pathLength="1" d="M1096.4,332.6 L1096.4,368.9" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl279" pathLength="1" d="M1096.4,368.9 L1123.7,368.9" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl281" pathLength="1" d="M1096.4,368.9 L1042.6,368.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl283" pathLength="1" d="M1103.7,296.2 L1042.5,296.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<text x="1092.1" y="140.1" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#7F776B" text-anchor="middle" letter-spacing="1.4" class="ml285">NOV 26</text>
 <g class="st s0">
-  <circle cx="125.6" cy="207.9" r="1.99" fill="#5B5046"/>
+  <circle cx="125.4" cy="207.9" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s1">
-  <circle cx="213.6" cy="324.5" r="2.44" fill="#574D43"/>
+  <circle cx="212.5" cy="324.5" r="2.44" fill="#574D43"/>
 </g>
 <g class="st s2">
-  <circle cx="235.0" cy="149.0" r="1.99" fill="#5B5046"/>
+  <circle cx="233.2" cy="149.0" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s3">
-  <circle cx="235.0" cy="185.3" r="1.99" fill="#5B5046"/>
+  <circle cx="233.2" cy="185.3" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s4">
-  <circle cx="235.1" cy="221.6" r="1.99" fill="#5B5046"/>
+  <circle cx="233.3" cy="221.6" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s5">
-  <circle cx="263.1" cy="149.0" r="1.99" fill="#5B5046"/>
+  <circle cx="260.5" cy="149.0" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s6">
-  <circle cx="270.1" cy="257.9" r="1.99" fill="#5B5046"/>
+  <circle cx="267.3" cy="257.9" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s7">
-  <circle cx="270.1" cy="294.2" r="1.99" fill="#5B5046"/>
+  <circle cx="267.3" cy="294.2" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s8">
-  <circle cx="270.2" cy="330.5" r="1.99" fill="#5B5046"/>
+  <circle cx="267.4" cy="330.5" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s9">
-  <circle cx="347.8" cy="322.7" r="2.32" fill="#584E44"/>
+  <circle cx="344.3" cy="322.7" r="2.32" fill="#584E44"/>
 </g>
 <g class="st s10">
-  <circle cx="382.5" cy="141.3" r="1.99" fill="#5B5046"/>
+  <circle cx="378.0" cy="141.3" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s11">
-  <circle cx="382.6" cy="213.8" r="2.75" fill="#544A41"/>
+  <circle cx="378.1" cy="213.8" r="2.75" fill="#544A41"/>
 </g>
 <g class="st s12">
-  <circle cx="382.8" cy="322.7" r="3.14" fill="#50473E"/>
+  <circle cx="378.3" cy="322.7" r="3.14" fill="#50473E"/>
 </g>
 <g class="st s13">
-  <path d="M382.8,347.1 v23.8 M370.9,359.0 h23.8" stroke="#959088" stroke-width="0.9" stroke-linecap="round"/>
-  <circle cx="382.8" cy="359.0" r="4.75" fill="#423B33"/>
+  <path d="M378.3,347.1 v23.8 M366.5,359.0 h23.8" stroke="#959088" stroke-width="0.9" stroke-linecap="round"/>
+  <circle cx="378.3" cy="359.0" r="4.75" fill="#423B33"/>
 </g>
 <g class="st s14">
-  <circle cx="410.6" cy="141.3" r="3.21" fill="#50473E"/>
+  <circle cx="405.3" cy="141.3" r="3.21" fill="#50473E"/>
 </g>
 <g class="st s15">
-  <circle cx="410.6" cy="177.5" r="2.32" fill="#584E44"/>
+  <circle cx="405.4" cy="177.5" r="2.32" fill="#584E44"/>
 </g>
 <g class="st s16">
-  <circle cx="410.7" cy="213.8" r="2.32" fill="#584E44"/>
+  <circle cx="405.4" cy="213.8" r="2.32" fill="#584E44"/>
 </g>
 <g class="st s17">
-  <circle cx="403.1" cy="250.2" r="2.32" fill="#584E44"/>
+  <circle cx="398.1" cy="250.2" r="2.32" fill="#584E44"/>
 </g>
 <g class="st s18">
-  <circle cx="403.2" cy="322.8" r="2.44" fill="#574D43"/>
+  <circle cx="398.2" cy="322.8" r="2.44" fill="#574D43"/>
 </g>
 <g class="st s19">
-  <circle cx="403.3" cy="359.1" r="2.65" fill="#554B42"/>
+  <circle cx="398.2" cy="359.1" r="2.65" fill="#554B42"/>
 </g>
 <g class="st s20">
-  <circle cx="431.1" cy="141.3" r="1.99" fill="#5B5046"/>
+  <circle cx="425.2" cy="141.3" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s21">
-  <circle cx="431.1" cy="177.6" r="1.99" fill="#5B5046"/>
+  <circle cx="425.3" cy="177.6" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s22">
-  <circle cx="431.2" cy="213.9" r="2.65" fill="#554B42"/>
+  <circle cx="425.3" cy="213.9" r="2.65" fill="#554B42"/>
 </g>
 <g class="st s23">
-  <circle cx="431.2" cy="250.2" r="1.99" fill="#5B5046"/>
+  <circle cx="425.4" cy="250.2" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s24">
-  <circle cx="431.3" cy="322.8" r="2.18" fill="#594F45"/>
+  <circle cx="425.5" cy="322.8" r="2.18" fill="#594F45"/>
 </g>
 <g class="st s25">
-  <circle cx="487.6" cy="256.1" r="2.44" fill="#574D43"/>
+  <circle cx="480.1" cy="256.1" r="2.44" fill="#574D43"/>
 </g>
 <g class="st s26">
-  <circle cx="487.7" cy="292.4" r="1.99" fill="#5B5046"/>
+  <circle cx="480.2" cy="292.4" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s27">
-  <circle cx="487.7" cy="328.7" r="2.32" fill="#584E44"/>
+  <circle cx="480.2" cy="328.7" r="2.32" fill="#584E44"/>
 </g>
 <g class="st s28">
-  <circle cx="515.6" cy="219.8" r="2.32" fill="#584E44"/>
+  <circle cx="507.4" cy="219.8" r="2.32" fill="#584E44"/>
 </g>
 <g class="st s29">
-  <circle cx="515.8" cy="292.4" r="2.32" fill="#584E44"/>
+  <circle cx="507.5" cy="292.4" r="2.32" fill="#584E44"/>
 </g>
 <g class="st s30">
-  <circle cx="515.8" cy="328.7" r="1.99" fill="#5B5046"/>
+  <circle cx="507.5" cy="328.7" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s31">
-  <circle cx="522.7" cy="365.0" r="2.32" fill="#584E44"/>
+  <circle cx="514.2" cy="365.0" r="2.32" fill="#584E44"/>
 </g>
 <g class="st s32">
-  <circle cx="550.5" cy="147.3" r="2.44" fill="#574D43"/>
+  <circle cx="541.2" cy="147.3" r="2.44" fill="#574D43"/>
 </g>
 <g class="st s33">
-  <circle cx="550.6" cy="256.1" r="1.99" fill="#5B5046"/>
+  <circle cx="541.4" cy="256.1" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s34">
-  <circle cx="550.7" cy="328.7" r="2.65" fill="#554B42"/>
+  <circle cx="541.5" cy="328.7" r="2.65" fill="#554B42"/>
 </g>
 <g class="st s35">
-  <circle cx="578.6" cy="147.3" r="2.18" fill="#594F45"/>
+  <circle cx="568.5" cy="147.3" r="2.18" fill="#594F45"/>
 </g>
 <g class="st s36">
-  <circle cx="578.6" cy="183.5" r="3.00" fill="#52483F"/>
+  <circle cx="568.5" cy="183.5" r="3.00" fill="#52483F"/>
 </g>
 <g class="st s37">
-  <circle cx="572.1" cy="262.0" r="3.53" fill="#4D443C"/>
+  <circle cx="562.2" cy="262.0" r="3.53" fill="#4D443C"/>
 </g>
 <g class="st s38">
-  <circle cx="572.2" cy="334.6" r="3.14" fill="#50473E"/>
+  <circle cx="562.3" cy="334.6" r="3.14" fill="#50473E"/>
 </g>
 <g class="st s39">
-  <circle cx="600.1" cy="153.2" r="2.83" fill="#534A41"/>
+  <circle cx="589.4" cy="153.2" r="2.83" fill="#534A41"/>
 </g>
 <g class="st s40">
-  <circle cx="600.1" cy="189.5" r="2.83" fill="#534A41"/>
+  <circle cx="589.4" cy="189.5" r="2.83" fill="#534A41"/>
 </g>
 <g class="st s41">
-  <circle cx="600.3" cy="298.3" r="2.44" fill="#574D43"/>
+  <circle cx="589.6" cy="298.3" r="2.44" fill="#574D43"/>
 </g>
 <g class="st s42">
-  <circle cx="607.2" cy="370.9" r="2.32" fill="#584E44"/>
+  <circle cx="596.3" cy="370.9" r="2.32" fill="#584E44"/>
 </g>
 <g class="st s43">
-  <circle cx="620.5" cy="153.2" r="2.32" fill="#584E44"/>
+  <circle cx="609.3" cy="153.2" r="2.32" fill="#584E44"/>
 </g>
 <g class="st s44">
-  <circle cx="620.6" cy="189.5" r="2.32" fill="#584E44"/>
+  <circle cx="609.3" cy="189.5" r="2.32" fill="#584E44"/>
 </g>
 <g class="st s45">
-  <circle cx="620.6" cy="225.8" r="2.32" fill="#584E44"/>
+  <circle cx="609.4" cy="225.8" r="2.32" fill="#584E44"/>
 </g>
 <g class="st s46">
-  <circle cx="620.8" cy="334.7" r="2.65" fill="#554B42"/>
+  <circle cx="609.5" cy="334.7" r="2.65" fill="#554B42"/>
 </g>
 <g class="st s47">
-  <circle cx="620.9" cy="371.0" r="3.59" fill="#4C443B"/>
+  <circle cx="609.6" cy="371.0" r="3.59" fill="#4C443B"/>
 </g>
 <g class="st s48">
-  <circle cx="648.6" cy="153.2" r="2.55" fill="#564C42"/>
+  <circle cx="636.6" cy="153.2" r="2.55" fill="#564C42"/>
 </g>
 <g class="st s49">
-  <circle cx="655.5" cy="189.5" r="2.18" fill="#594F45"/>
+  <circle cx="643.3" cy="189.5" r="2.18" fill="#594F45"/>
 </g>
 <g class="st s50">
-  <path d="M655.6,215.1 v21.5 M644.9,225.8 h21.5" stroke="#97928A" stroke-width="0.9" stroke-linecap="round"/>
-  <circle cx="655.6" cy="225.8" r="4.29" fill="#463F37"/>
+  <path d="M643.3,215.1 v21.5 M632.6,225.8 h21.5" stroke="#97928A" stroke-width="0.9" stroke-linecap="round"/>
+  <circle cx="643.3" cy="225.8" r="4.29" fill="#463F37"/>
 </g>
 <g class="st s51">
-  <circle cx="655.6" cy="262.1" r="2.65" fill="#554B42"/>
+  <circle cx="643.4" cy="262.1" r="2.65" fill="#554B42"/>
 </g>
 <g class="st s52">
-  <circle cx="655.7" cy="298.4" r="2.44" fill="#574D43"/>
+  <circle cx="643.4" cy="298.4" r="2.44" fill="#574D43"/>
 </g>
 <g class="st s53">
-  <circle cx="655.8" cy="334.7" r="2.75" fill="#544A41"/>
+  <circle cx="643.5" cy="334.7" r="2.75" fill="#544A41"/>
 </g>
 <g class="st s54">
-  <circle cx="655.8" cy="371.0" r="3.75" fill="#4B433A"/>
+  <circle cx="643.5" cy="371.0" r="3.75" fill="#4B433A"/>
 </g>
 <g class="st s55">
-  <circle cx="683.6" cy="153.2" r="2.92" fill="#524940"/>
+  <circle cx="670.5" cy="153.2" r="2.92" fill="#524940"/>
 </g>
 <g class="st s56">
-  <circle cx="683.6" cy="189.5" r="3.91" fill="#494139"/>
+  <circle cx="670.6" cy="189.5" r="3.91" fill="#494139"/>
 </g>
 <g class="st s57">
-  <circle cx="683.7" cy="225.8" r="3.96" fill="#494139"/>
+  <circle cx="670.6" cy="225.8" r="3.96" fill="#494139"/>
 </g>
 <g class="st s58">
-  <circle cx="683.7" cy="262.1" r="2.44" fill="#574D43"/>
+  <circle cx="670.7" cy="262.1" r="2.44" fill="#574D43"/>
 </g>
 <g class="st s59">
-  <circle cx="676.2" cy="298.5" r="3.81" fill="#4A423A"/>
+  <circle cx="663.3" cy="298.5" r="3.81" fill="#4A423A"/>
 </g>
 <g class="st s60">
-  <circle cx="677.2" cy="357.2" r="4.01" fill="#494138"/>
+  <circle cx="664.4" cy="357.2" r="4.01" fill="#494138"/>
 </g>
 <g class="st s61">
-  <circle cx="705.0" cy="139.5" r="1.99" fill="#5B5046"/>
+  <circle cx="691.3" cy="139.5" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s62">
-  <circle cx="705.1" cy="175.8" r="2.65" fill="#554B42"/>
+  <circle cx="691.4" cy="175.8" r="2.65" fill="#554B42"/>
 </g>
 <g class="st s63">
-  <circle cx="705.2" cy="248.4" r="1.99" fill="#5B5046"/>
+  <circle cx="691.5" cy="248.4" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s64">
-  <circle cx="733.1" cy="139.5" r="1.99" fill="#5B5046"/>
+  <circle cx="718.6" cy="139.5" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s65">
-  <circle cx="740.3" cy="357.2" r="3.59" fill="#4C443B"/>
+  <circle cx="725.6" cy="357.2" r="3.59" fill="#4C443B"/>
 </g>
 <g class="st s66">
-  <circle cx="768.0" cy="139.5" r="4.06" fill="#484038"/>
+  <circle cx="752.6" cy="139.5" r="4.06" fill="#484038"/>
 </g>
 <g class="st s67">
-  <circle cx="768.1" cy="175.8" r="2.92" fill="#524940"/>
+  <circle cx="752.6" cy="175.8" r="2.92" fill="#524940"/>
 </g>
 <g class="st s68">
-  <circle cx="768.2" cy="248.4" r="2.83" fill="#534A41"/>
+  <circle cx="752.7" cy="248.4" r="2.83" fill="#534A41"/>
 </g>
 <g class="st s69">
-  <circle cx="760.6" cy="284.7" r="3.81" fill="#4A423A"/>
+  <circle cx="745.4" cy="284.7" r="3.81" fill="#4A423A"/>
 </g>
 <g class="st s70">
-  <circle cx="760.7" cy="321.0" r="2.44" fill="#574D43"/>
+  <circle cx="745.4" cy="321.0" r="2.44" fill="#574D43"/>
 </g>
 <g class="st s71">
-  <path d="M760.8,345.1 v24.3 M748.6,357.3 h24.3" stroke="#958F88" stroke-width="0.9" stroke-linecap="round"/>
-  <circle cx="760.8" cy="357.3" r="4.87" fill="#413A33"/>
+  <path d="M745.5,345.1 v24.3 M733.3,357.3 h24.3" stroke="#958F88" stroke-width="0.9" stroke-linecap="round"/>
+  <circle cx="745.5" cy="357.3" r="4.87" fill="#413A33"/>
 </g>
 <g class="st s72">
-  <path d="M788.5,128.1 v23.0 M777.0,139.6 h23.0" stroke="#969089" stroke-width="0.9" stroke-linecap="round"/>
-  <circle cx="788.5" cy="139.6" r="4.59" fill="#433C34"/>
+  <path d="M772.4,128.1 v23.0 M761.0,139.6 h23.0" stroke="#969089" stroke-width="0.9" stroke-linecap="round"/>
+  <circle cx="772.4" cy="139.6" r="4.59" fill="#433C34"/>
 </g>
 <g class="st s73">
-  <circle cx="788.6" cy="175.9" r="2.65" fill="#554B42"/>
+  <circle cx="772.5" cy="175.9" r="2.65" fill="#554B42"/>
 </g>
 <g class="st s74">
-  <circle cx="788.8" cy="321.0" r="2.65" fill="#554B42"/>
+  <circle cx="772.7" cy="321.0" r="2.65" fill="#554B42"/>
 </g>
 <g class="st s75">
-  <circle cx="788.9" cy="357.3" r="2.83" fill="#534A41"/>
+  <circle cx="772.8" cy="357.3" r="2.83" fill="#534A41"/>
 </g>
 <g class="st s76">
-  <circle cx="823.5" cy="139.6" r="3.07" fill="#51483F"/>
+  <circle cx="806.4" cy="139.6" r="3.07" fill="#51483F"/>
 </g>
 <g class="st s77">
-  <circle cx="824.6" cy="254.3" r="2.18" fill="#594F45"/>
+  <circle cx="807.5" cy="254.3" r="2.18" fill="#594F45"/>
 </g>
 <g class="st s78">
-  <circle cx="824.7" cy="326.8" r="2.44" fill="#574D43"/>
+  <circle cx="807.6" cy="326.8" r="2.44" fill="#574D43"/>
 </g>
 <g class="st s79">
-  <circle cx="824.8" cy="363.1" r="2.44" fill="#574D43"/>
+  <circle cx="807.6" cy="363.1" r="2.44" fill="#574D43"/>
 </g>
 <g class="st s80">
-  <circle cx="845.2" cy="363.2" r="1.99" fill="#5B5046"/>
+  <circle cx="827.5" cy="363.2" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s81">
-  <circle cx="873.3" cy="326.9" r="1.99" fill="#5B5046"/>
+  <circle cx="854.8" cy="326.9" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s82">
-  <circle cx="873.3" cy="363.2" r="2.18" fill="#594F45"/>
+  <circle cx="854.8" cy="363.2" r="2.18" fill="#594F45"/>
 </g>
 <g class="st s83">
-  <circle cx="907.9" cy="145.5" r="2.44" fill="#574D43"/>
+  <circle cx="888.4" cy="145.5" r="2.44" fill="#574D43"/>
 </g>
 <g class="st s84">
-  <circle cx="908.0" cy="181.8" r="3.00" fill="#52483F"/>
+  <circle cx="888.5" cy="181.8" r="3.00" fill="#52483F"/>
 </g>
 <g class="st s85">
-  <circle cx="908.0" cy="218.1" r="2.18" fill="#594F45"/>
+  <circle cx="888.6" cy="218.1" r="2.18" fill="#594F45"/>
 </g>
 <g class="st s86">
-  <circle cx="908.1" cy="254.3" r="2.55" fill="#564C42"/>
+  <circle cx="888.6" cy="254.3" r="2.55" fill="#564C42"/>
 </g>
 <g class="st s87">
-  <circle cx="908.2" cy="290.6" r="2.18" fill="#594F45"/>
+  <circle cx="888.7" cy="290.6" r="2.18" fill="#594F45"/>
 </g>
 <g class="st s88">
-  <circle cx="908.2" cy="326.9" r="1.99" fill="#5B5046"/>
+  <circle cx="888.7" cy="326.9" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s89">
-  <circle cx="908.3" cy="363.2" r="1.99" fill="#5B5046"/>
+  <circle cx="888.8" cy="363.2" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s90">
-  <circle cx="936.0" cy="145.5" r="3.41" fill="#4E453D"/>
+  <circle cx="915.7" cy="145.5" r="3.41" fill="#4E453D"/>
 </g>
 <g class="st s91">
-  <circle cx="936.1" cy="181.8" r="2.44" fill="#574D43"/>
+  <circle cx="915.8" cy="181.8" r="2.44" fill="#574D43"/>
 </g>
 <g class="st s92">
-  <circle cx="936.1" cy="218.1" r="2.65" fill="#554B42"/>
+  <circle cx="915.9" cy="218.1" r="2.65" fill="#554B42"/>
 </g>
 <g class="st s93">
-  <circle cx="928.6" cy="254.4" r="2.75" fill="#544A41"/>
+  <circle cx="908.5" cy="254.4" r="2.75" fill="#544A41"/>
 </g>
 <g class="st s94">
-  <circle cx="933.4" cy="290.2" r="3.00" fill="#52483F"/>
+  <circle cx="913.2" cy="290.2" r="3.00" fill="#52483F"/>
 </g>
 <g class="st s95">
-  <circle cx="933.5" cy="326.5" r="1.99" fill="#5B5046"/>
+  <circle cx="913.3" cy="326.5" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s96">
-  <circle cx="933.5" cy="362.8" r="1.99" fill="#5B5046"/>
+  <circle cx="913.3" cy="362.8" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s97">
-  <circle cx="961.3" cy="145.1" r="2.18" fill="#594F45"/>
+  <circle cx="940.3" cy="145.1" r="2.18" fill="#594F45"/>
 </g>
 <g class="st s98">
-  <circle cx="961.4" cy="181.4" r="2.75" fill="#544A41"/>
+  <circle cx="940.4" cy="181.4" r="2.75" fill="#544A41"/>
 </g>
 <g class="st s99">
-  <circle cx="961.4" cy="217.7" r="3.34" fill="#4E463D"/>
+  <circle cx="940.4" cy="217.7" r="3.34" fill="#4E463D"/>
 </g>
 <g class="st s100">
-  <circle cx="961.5" cy="254.0" r="3.00" fill="#52483F"/>
+  <circle cx="940.5" cy="254.0" r="3.00" fill="#52483F"/>
 </g>
 <g class="st s101">
-  <circle cx="961.5" cy="290.2" r="2.65" fill="#554B42"/>
+  <circle cx="940.5" cy="290.2" r="2.65" fill="#554B42"/>
 </g>
 <g class="st s102">
-  <circle cx="961.6" cy="326.5" r="1.99" fill="#5B5046"/>
+  <circle cx="940.6" cy="326.5" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s103">
-  <circle cx="954.0" cy="362.9" r="2.18" fill="#594F45"/>
+  <circle cx="933.2" cy="362.9" r="2.18" fill="#594F45"/>
 </g>
 <g class="st s104">
-  <circle cx="981.8" cy="145.2" r="2.44" fill="#574D43"/>
+  <circle cx="960.2" cy="145.2" r="2.44" fill="#574D43"/>
 </g>
 <g class="st s105">
-  <circle cx="981.8" cy="181.5" r="2.44" fill="#574D43"/>
+  <circle cx="960.2" cy="181.5" r="2.44" fill="#574D43"/>
 </g>
 <g class="st s106">
-  <circle cx="981.9" cy="217.8" r="1.99" fill="#5B5046"/>
+  <circle cx="960.3" cy="217.8" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s107">
-  <circle cx="982.0" cy="254.0" r="1.99" fill="#5B5046"/>
+  <circle cx="960.4" cy="254.0" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s108">
-  <circle cx="982.0" cy="290.3" r="1.99" fill="#5B5046"/>
+  <circle cx="960.4" cy="290.3" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s109">
-  <circle cx="982.1" cy="326.6" r="2.32" fill="#584E44"/>
+  <circle cx="960.5" cy="326.6" r="2.32" fill="#584E44"/>
 </g>
 <g class="st s110">
-  <circle cx="982.1" cy="362.9" r="2.44" fill="#574D43"/>
+  <circle cx="960.5" cy="362.9" r="2.44" fill="#574D43"/>
 </g>
 <g class="st s111">
-  <circle cx="1009.9" cy="145.2" r="3.47" fill="#4D453C"/>
+  <circle cx="987.5" cy="145.2" r="3.47" fill="#4D453C"/>
 </g>
 <g class="st s112">
-  <circle cx="1016.8" cy="217.8" r="2.83" fill="#534A41"/>
+  <circle cx="994.2" cy="217.8" r="2.83" fill="#534A41"/>
 </g>
 <g class="st s113">
-  <circle cx="1016.9" cy="254.0" r="1.99" fill="#5B5046"/>
+  <circle cx="994.3" cy="254.0" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s114">
-  <circle cx="1016.9" cy="290.3" r="3.28" fill="#4F463D"/>
+  <circle cx="994.3" cy="290.3" r="3.28" fill="#4F463D"/>
 </g>
 <g class="st s115">
-  <circle cx="1017.0" cy="326.6" r="1.99" fill="#5B5046"/>
+  <circle cx="994.4" cy="326.6" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s116">
-  <circle cx="1017.1" cy="362.9" r="1.99" fill="#5B5046"/>
+  <circle cx="994.5" cy="362.9" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s117">
-  <circle cx="1044.8" cy="145.2" r="1.99" fill="#5B5046"/>
+  <circle cx="1021.4" cy="145.2" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s118">
-  <circle cx="1044.9" cy="181.5" r="1.99" fill="#5B5046"/>
+  <circle cx="1021.5" cy="181.5" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s119">
-  <circle cx="1044.9" cy="217.8" r="1.99" fill="#5B5046"/>
+  <circle cx="1021.5" cy="217.8" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s120">
-  <circle cx="1045.0" cy="254.0" r="1.99" fill="#5B5046"/>
+  <circle cx="1021.6" cy="254.0" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s121">
-  <circle cx="1045.0" cy="290.3" r="2.18" fill="#594F45"/>
+  <circle cx="1021.6" cy="290.3" r="2.18" fill="#594F45"/>
 </g>
 <g class="st s122">
-  <circle cx="1037.5" cy="326.7" r="2.18" fill="#594F45"/>
+  <circle cx="1014.3" cy="326.7" r="2.18" fill="#594F45"/>
 </g>
 <g class="st s123">
-  <circle cx="1037.5" cy="363.0" r="3.70" fill="#4B433B"/>
+  <circle cx="1014.3" cy="363.0" r="3.70" fill="#4B433B"/>
 </g>
 <g class="st s124">
-  <circle cx="1066.3" cy="187.4" r="2.18" fill="#594F45"/>
+  <circle cx="1042.3" cy="187.4" r="2.18" fill="#594F45"/>
 </g>
 <g class="st s125">
-  <circle cx="1066.4" cy="223.7" r="1.99" fill="#5B5046"/>
+  <circle cx="1042.4" cy="223.7" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s126">
-  <circle cx="1066.5" cy="296.2" r="2.18" fill="#594F45"/>
+  <circle cx="1042.5" cy="296.2" r="2.18" fill="#594F45"/>
 </g>
 <g class="st s127">
-  <circle cx="1066.6" cy="368.8" r="1.99" fill="#5B5046"/>
+  <circle cx="1042.6" cy="368.8" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s128">
-  <circle cx="1094.4" cy="151.1" r="2.32" fill="#584E44"/>
+  <circle cx="1069.5" cy="151.1" r="2.32" fill="#584E44"/>
 </g>
 <g class="st s129">
-  <circle cx="1094.4" cy="187.4" r="1.99" fill="#5B5046"/>
+  <circle cx="1069.6" cy="187.4" r="1.99" fill="#5B5046"/>
 </g>
 <g class="st s130">
-  <circle cx="1129.4" cy="187.4" r="3.28" fill="#4F463D"/>
+  <circle cx="1103.5" cy="187.4" r="3.28" fill="#4F463D"/>
 </g>
 <g class="st s131">
-  <circle cx="1129.4" cy="223.7" r="3.34" fill="#4E463D"/>
+  <circle cx="1103.6" cy="223.7" r="3.34" fill="#4E463D"/>
 </g>
 <g class="st s132">
-  <circle cx="1129.5" cy="260.0" r="3.53" fill="#4D443C"/>
+  <circle cx="1103.7" cy="260.0" r="3.53" fill="#4D443C"/>
 </g>
 <g class="st s133">
-  <circle cx="1129.5" cy="296.2" r="2.65" fill="#554B42"/>
+  <circle cx="1103.7" cy="296.2" r="2.65" fill="#554B42"/>
 </g>
 <g class="st s134">
-  <circle cx="1121.9" cy="332.6" r="3.00" fill="#52483F"/>
+  <circle cx="1096.4" cy="332.6" r="3.00" fill="#52483F"/>
 </g>
 <g class="st s135">
-  <path d="M1122.0,357.3 v23.2 M1110.4,368.9 h23.2" stroke="#969089" stroke-width="0.9" stroke-linecap="round"/>
-  <circle cx="1122.0" cy="368.9" r="4.63" fill="#433C34"/>
+  <path d="M1096.4,357.3 v23.2 M1084.8,368.9 h23.2" stroke="#969089" stroke-width="0.9" stroke-linecap="round"/>
+  <circle cx="1096.4" cy="368.9" r="4.63" fill="#433C34"/>
 </g>
 <g class="st s136">
-  <circle cx="1149.8" cy="151.2" r="2.55" fill="#564C42"/>
+  <circle cx="1123.4" cy="151.2" r="2.55" fill="#564C42"/>
 </g>
 <g class="st s137">
-  <path d="M1149.8,170.0 v35.0 M1132.3,187.5 h35.0" stroke="#8A8680" stroke-width="0.9" stroke-linecap="round"/>
-  <circle cx="1149.8" cy="187.5" r="7.00" fill="#2E2A24"/>
+  <path d="M1123.4,170.0 v35.0 M1105.9,187.5 h35.0" stroke="#8A8680" stroke-width="0.9" stroke-linecap="round"/>
+  <circle cx="1123.4" cy="187.5" r="7.00" fill="#2E2A24"/>
 </g>
 <g class="st s138">
-  <circle cx="1149.9" cy="223.7" r="3.28" fill="#4F463D"/>
+  <circle cx="1123.5" cy="223.7" r="3.28" fill="#4F463D"/>
 </g>
 <g class="st s139">
-  <circle cx="1149.9" cy="260.0" r="3.96" fill="#494139"/>
+  <circle cx="1123.5" cy="260.0" r="3.96" fill="#494139"/>
 </g>
 <g class="st s140">
-  <circle cx="1150.0" cy="296.3" r="2.65" fill="#554B42"/>
+  <circle cx="1123.6" cy="296.3" r="2.65" fill="#554B42"/>
+</g>
+<g class="st s141">
+  <circle cx="1123.7" cy="368.9" r="2.75" fill="#544A41"/>
 </g>
 <g class="bn">
-  <circle cx="1149.8" cy="187.5" r="12.0" fill="none" stroke="#D41F26" stroke-width="1.2"/>
+  <circle cx="1123.4" cy="187.5" r="12.0" fill="none" stroke="#D41F26" stroke-width="1.2"/>
   <text x="1095.2" y="96.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" font-weight="800" fill="#D41F26" text-anchor="middle" letter-spacing="1.1">BRIGHTEST · 117 ON 23 NOV 26</text>
 </g>
 <g class="sw">
@@ -1195,22 +1203,22 @@
   <path d="M118.0,112 l-5,-8 h10 Z" fill="#D41F26"/>
   <path d="M118.0,394 l-5,8 h10 Z" fill="#D41F26"/>
 </g>
-<text x="241.3" y="414.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" font-weight="600" fill="#A2988A" text-anchor="middle" letter-spacing="1.1">MAR</text>
-<text x="461.5" y="414.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" font-weight="600" fill="#A2988A" text-anchor="middle" letter-spacing="1.1">JUN</text>
-<text x="572.3" y="414.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" font-weight="600" fill="#A2988A" text-anchor="middle" letter-spacing="1.1">JUL</text>
-<text x="683.1" y="414.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" font-weight="600" fill="#A2988A" text-anchor="middle" letter-spacing="1.1">AUG</text>
-<text x="821.7" y="414.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" font-weight="600" fill="#A2988A" text-anchor="middle" letter-spacing="1.1">SEP</text>
-<text x="932.5" y="414.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" font-weight="600" fill="#A2988A" text-anchor="middle" letter-spacing="1.1">OCT</text>
-<text x="1071.0" y="414.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" font-weight="600" fill="#A2988A" text-anchor="middle" letter-spacing="1.1">NOV</text>
+<text x="239.3" y="414.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" font-weight="600" fill="#A2988A" text-anchor="middle" letter-spacing="1.1">MAR</text>
+<text x="454.8" y="414.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" font-weight="600" fill="#A2988A" text-anchor="middle" letter-spacing="1.1">JUN</text>
+<text x="562.4" y="414.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" font-weight="600" fill="#A2988A" text-anchor="middle" letter-spacing="1.1">JUL</text>
+<text x="670.1" y="414.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" font-weight="600" fill="#A2988A" text-anchor="middle" letter-spacing="1.1">AUG</text>
+<text x="804.7" y="414.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" font-weight="600" fill="#A2988A" text-anchor="middle" letter-spacing="1.1">SEP</text>
+<text x="912.3" y="414.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" font-weight="600" fill="#A2988A" text-anchor="middle" letter-spacing="1.1">OCT</text>
+<text x="1046.9" y="414.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" font-weight="600" fill="#A2988A" text-anchor="middle" letter-spacing="1.1">NOV</text>
 <path d="M48,436 H1192" stroke="#D9D0C1" stroke-width="1.4" fill="none"/>
 <text x="48.0" y="460.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" font-weight="700" fill="#A2988A" text-anchor="start" letter-spacing="1.6">CONTRIBUTIONS</text>
-<text x="160.0" y="460.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="800" fill="#2E2A24" text-anchor="start" letter-spacing="0.6">1159</text>
+<text x="160.0" y="460.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="800" fill="#2E2A24" text-anchor="start" letter-spacing="0.6">1166</text>
 <text x="253.0" y="460.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" font-weight="700" fill="#A2988A" text-anchor="start" letter-spacing="1.6">ACTIVE DAYS</text>
-<text x="365.0" y="460.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="800" fill="#2E2A24" text-anchor="start" letter-spacing="0.6">141 / 523</text>
+<text x="365.0" y="460.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="800" fill="#2E2A24" text-anchor="start" letter-spacing="0.6">142 / 524</text>
 <text x="458.0" y="460.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" font-weight="700" fill="#A2988A" text-anchor="start" letter-spacing="1.6">BRIGHTEST</text>
 <text x="570.0" y="460.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="800" fill="#2E2A24" text-anchor="start" letter-spacing="0.6">117</text>
 <text x="48.0" y="478.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" font-weight="700" fill="#A2988A" text-anchor="start" letter-spacing="1.6">CHARTED</text>
-<text x="160.0" y="478.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="800" fill="#2E2A24" text-anchor="start" letter-spacing="0.6">24 JUN 25 – 28 NOV 26</text>
+<text x="160.0" y="478.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="800" fill="#2E2A24" text-anchor="start" letter-spacing="0.6">24 JUN 25 – 29 NOV 26</text>
 <text x="760.0" y="460.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" font-weight="700" fill="#A2988A" text-anchor="start" letter-spacing="1.6">MAGNITUDE</text>
 <circle cx="866.0" cy="456.0" r="1.99" fill="#5B5046"/>
 <text x="878.0" y="460.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" fill="#7D7266" text-anchor="start" letter-spacing="0.6">1</text>
