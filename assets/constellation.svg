@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 486" width="1240" height="486" role="img" aria-label="Every day of work as a printed star chart: 1355 contributions across 150 active days out of 532, each star a day placed by its week and weekday, brightness by commit count, brightest 117">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 486" width="1240" height="486" role="img" aria-label="Every day of work as a printed star chart: 1393 contributions across 151 active days out of 533, each star a day placed by its week and weekday, brightness by commit count, brightest 117">
 <title>Commit Activity</title>
 <defs><pattern id="cg" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#E6DBCA"/></pattern><style>
 @keyframes blip{0%,100%{opacity:1}50%{opacity:.25}}
@@ -303,8 +303,10 @@
 .cl297{stroke-dasharray:1;stroke-dashoffset:1;animation:cl297 30.0s linear infinite}
 @keyframes cl299{0%,77.37%{stroke-dashoffset:1}81.37%,100%{stroke-dashoffset:0}}
 .cl299{stroke-dasharray:1;stroke-dashoffset:1;animation:cl299 30.0s linear infinite}
-@keyframes ml301{0%,79.37%{opacity:0}83.37%,100%{opacity:1}}
-.ml301{animation:ml301 30.0s linear infinite}
+@keyframes cl301{0%,77.37%{stroke-dashoffset:1}81.37%,100%{stroke-dashoffset:0}}
+.cl301{stroke-dasharray:1;stroke-dashoffset:1;animation:cl301 30.0s linear infinite}
+@keyframes ml303{0%,79.37%{opacity:0}83.37%,100%{opacity:1}}
+.ml303{animation:ml303 30.0s linear infinite}
 @keyframes s0{0%,3.91%{opacity:0;transform:scale(.3)}5.91%,100%{opacity:1;transform:scale(1)}}
 .s0{animation:s0 30.0s ease-out infinite}
 @keyframes s1{0%,9.98%{opacity:0;transform:scale(.3)}11.98%,100%{opacity:1;transform:scale(1)}}
@@ -605,6 +607,8 @@
 .s148{animation:s148 30.0s ease-out infinite}
 @keyframes s149{0%,76.77%{opacity:0;transform:scale(.3)}78.77%,100%{opacity:1;transform:scale(1)}}
 .s149{animation:s149 30.0s ease-out infinite}
+@keyframes s150{0%,76.77%{opacity:0;transform:scale(.3)}78.77%,100%{opacity:1;transform:scale(1)}}
+.s150{animation:s150 30.0s ease-out infinite}
 @keyframes bn{0%,74.10%{opacity:0}78.10%,100%{opacity:1}}
 .bn{animation:bn 30.0s linear infinite}
 @keyframes sweep{0%,4%{transform:translateX(0)}78%,100%{transform:translateX(1050.0px)}}
@@ -796,13 +800,14 @@
 <path class="cl283" pathLength="1" d="M1072.2,368.9 L1019.9,368.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
 <path class="cl285" pathLength="1" d="M1079.3,296.2 L1019.8,296.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
 <text x="1071.4" y="140.1" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#7F776B" text-anchor="middle" letter-spacing="1.4" class="ml287">NOV 26</text>
-<path class="cl289" pathLength="1" d="M1132.5,209.9 L1132.6,246.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl291" pathLength="1" d="M1132.6,246.2 L1132.6,282.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl293" pathLength="1" d="M1132.6,282.5 L1132.7,318.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl295" pathLength="1" d="M1132.7,318.8 L1132.7,355.1" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl297" pathLength="1" d="M1132.5,209.9 L1159.0,173.6" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<path class="cl299" pathLength="1" d="M1159.0,173.6 L1158.9,137.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
-<text x="1140.1" y="126.3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#7F776B" text-anchor="middle" letter-spacing="1.4" class="ml301">DEC 26</text>
+<path class="cl289" pathLength="1" d="M1132.5,209.9 L1159.1,209.9" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl291" pathLength="1" d="M1159.1,209.9 L1159.0,173.6" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl293" pathLength="1" d="M1132.5,209.9 L1132.6,246.2" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl295" pathLength="1" d="M1132.6,246.2 L1132.6,282.5" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl297" pathLength="1" d="M1159.0,173.6 L1158.9,137.3" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl299" pathLength="1" d="M1132.6,282.5 L1132.7,318.8" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<path class="cl301" pathLength="1" d="M1132.7,318.8 L1132.7,355.1" fill="none" stroke="#999184" stroke-width="1.1" stroke-linecap="round"/>
+<text x="1142.5" y="126.3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="700" fill="#7F776B" text-anchor="middle" letter-spacing="1.4" class="ml303">DEC 26</text>
 <g class="st s0">
   <circle cx="125.2" cy="207.9" r="1.99" fill="#5B5046"/>
 </g>
@@ -1259,7 +1264,11 @@
   <circle cx="1158.9" cy="137.3" r="3.00" fill="#52483F"/>
 </g>
 <g class="st s149">
-  <circle cx="1159.0" cy="173.6" r="4.15" fill="#474037"/>
+  <path d="M1159.0,161.1 v25.1 M1146.4,173.6 h25.1" stroke="#948E88" stroke-width="0.9" stroke-linecap="round"/>
+  <circle cx="1159.0" cy="173.6" r="5.02" fill="#403932"/>
+</g>
+<g class="st s150">
+  <circle cx="1159.1" cy="209.9" r="3.47" fill="#4D453C"/>
 </g>
 <g class="bn">
   <circle cx="1098.5" cy="187.5" r="12.0" fill="none" stroke="#D41F26" stroke-width="1.2"/>
@@ -1280,13 +1289,13 @@
 <text x="1128.7" y="414.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" font-weight="600" fill="#A2988A" text-anchor="middle" letter-spacing="1.1">DEC</text>
 <path d="M48,436 H1192" stroke="#D9D0C1" stroke-width="1.4" fill="none"/>
 <text x="48.0" y="460.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" font-weight="700" fill="#A2988A" text-anchor="start" letter-spacing="1.6">CONTRIBUTIONS</text>
-<text x="160.0" y="460.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="800" fill="#2E2A24" text-anchor="start" letter-spacing="0.6">1355</text>
+<text x="160.0" y="460.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="800" fill="#2E2A24" text-anchor="start" letter-spacing="0.6">1393</text>
 <text x="253.0" y="460.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" font-weight="700" fill="#A2988A" text-anchor="start" letter-spacing="1.6">ACTIVE DAYS</text>
-<text x="365.0" y="460.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="800" fill="#2E2A24" text-anchor="start" letter-spacing="0.6">150 / 532</text>
+<text x="365.0" y="460.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="800" fill="#2E2A24" text-anchor="start" letter-spacing="0.6">151 / 533</text>
 <text x="458.0" y="460.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" font-weight="700" fill="#A2988A" text-anchor="start" letter-spacing="1.6">BRIGHTEST</text>
 <text x="570.0" y="460.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="800" fill="#2E2A24" text-anchor="start" letter-spacing="0.6">117</text>
 <text x="48.0" y="478.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" font-weight="700" fill="#A2988A" text-anchor="start" letter-spacing="1.6">CHARTED</text>
-<text x="160.0" y="478.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="800" fill="#2E2A24" text-anchor="start" letter-spacing="0.6">24 JUN 25 – 7 DEC 26</text>
+<text x="160.0" y="478.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="800" fill="#2E2A24" text-anchor="start" letter-spacing="0.6">24 JUN 25 – 8 DEC 26</text>
 <text x="760.0" y="460.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" font-weight="700" fill="#A2988A" text-anchor="start" letter-spacing="1.6">MAGNITUDE</text>
 <circle cx="866.0" cy="456.0" r="1.99" fill="#5B5046"/>
 <text x="878.0" y="460.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" fill="#7D7266" text-anchor="start" letter-spacing="0.6">1</text>
